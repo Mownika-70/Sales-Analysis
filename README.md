@@ -55,7 +55,6 @@ An interactive dashboard combining all findings into one view:
 - Region × Category performance matrix
 - **Interactive Region slicer** — click any region to filter every visual on the dashboard simultaneously
 
-![Dashboard Screenshot](./dashboard_screenshot.png)
 
 ## Key Insights
 
