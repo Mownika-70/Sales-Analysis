@@ -1,0 +1,609 @@
+Order ID,Order Date,Customer Name,Region,Product Category,Product,Quantity,Unit Price,Discount (%),Sales Amount,Profit,Payment Mode,Sales Rep
+ORD1346,05-03-2026,Derek Walker,East,Electronics,Smartphone,10.0,2815.77,0.0,28157.7,6972.8,UPI,Arun Kumar
+ORD1280,04/08/2025,David Williams,north,Clothing,Shoes,3.0,568.59,0.0,1705.77,598.71,Net Banking,Mohammed Faiz
+ORD1131,27/06/2025,Tiffany Anderson,west,Clothing,T-Shirt,9.0,2814.15,20.0,20261.88,4053.78,Debit Card,Lakshmi Narayanan
+ORD1127,2025-11-20,Steven Gonzalez,South,Groceries,Cooking Oil,1.0,47160.3,10.0,42444.27,7874.78,UPI,Anitha Rani
+ORD1389,19/08/2025,Javier Flores,north,Furniture,Bed Frame,4.0,53776.24,20.0,172083.97,15493.17,UPI,Sneha Reddy
+ORD1103,01/07/2026,Kimberly Sanchez,West,Electronics,Laptop,5.0,34409.4,0.0,172047.0,73273.85,UPI,Divya Menon
+ORD1058,01-05-2026,David Carter,West ,Furniture,Bed Frame,9.0,31331.1,20.0,225583.92,13769.28,UPI,Priya Sharma
+ORD1048,2025-07-25,Stephanie Pittman,west,Electronics,Headphones,1.0,991.73,15.0,842.97,172.15,Cash on Delivery,Divya Menon
+ORD1157,2026-06-28,Shelley Johnson,North,Groceries,Rice Bag,9.0,11231.63,20.0,80867.74,6304.72,Net Banking,Anitha Rani
+ORD1116,11/06/2025,Kristin Burton,north,Groceries,Cooking Oil,3.0,963.67,10.0,2601.91,908.86,Debit Card,Lakshmi Narayanan
+ORD1400,2025-06-01,Michelle Murray,East,Clothing,Jacket,4.0,25185.22,15.0,85629.75,16216.07,Credit Card,Mohammed Faiz
+ORD1392,2026-01-08,Jill Smith,South,Groceries,Beverages,3.0,28221.82,20.0,67732.37,20965.07,Cash on Delivery,Mohammed Faiz
+ORD1460,25-04-2025,Kelsey Lopez,West,Electronics,Smartwatch,10.0,30586.91,20.0,244695.28,74000.08,Credit Card,Anitha Rani
+ORD1527,17-01-2026,Travis Rhodes,south,Groceries,Rice Bag,10.0,49380.2,10.0,444421.8,125673.5,UPI,Vignesh S
+ORD1129,28/04/2026,Joanna Adams,West ,Clothing,Shoes,3.0,14090.75,5.0,40158.64,14707.33,Debit Card,Divya Menon
+ORD1370,2025-10-10,Tyler Jones,South,Electronics,Headphones,3.0,984.11,0.0,2952.33,1277.67,Debit Card,Arun Kumar
+ORD1478,05-03-2026,Alan Greene,North,Furniture,Office Chair,7.0,31199.49,15.0,185636.97,20538.96,UPI,Priya Sharma
+ORD1130,28/07/2025,Christine Perkins,East,Clothing,Jacket,1.0,11061.98,5.0,10508.88,3978.91,Cash on Delivery,Ravi Teja
+ORD1073,27-05-2025,Benjamin Caldwell,east,Groceries,Spices Set,9.0,11308.45,0.0,101776.05,44540.37,Cash on Delivery,Lakshmi Narayanan
+ORD1449,24/09/2025,Karen Fuller,east,Stationery,Art Kit,9.0,46668.25,5.0,399013.54,88976.68,Net Banking,Vignesh S
+ORD1393,2025-10-16,Teresa Pollard,north,Electronics,Headphones,9.0,18258.82,5.0,156112.91,34103.33,UPI,Priya Sharma
+ORD1045,28/08/2025,Michael Huber,west,Stationery,Pen Pack,2.0,14655.14,0.0,29310.28,9864.56,Cash on Delivery,Karthik Raja
+ORD1031,25/05/2025,Christopher Peterson,West ,Stationery,Art Kit,3.0,3490.61,15.0,8901.06,2215.35,Debit Card,Vignesh S
+ORD1037,2025-08-22,Candice Johnson,South,Furniture,Sofa,3.0,23002.54,5.0,65557.24,19975.66,Cash on Delivery,Priya Sharma
+ORD1010,14/11/2025,Robert Hale,North,Clothing,Cap,8.0,15760.06,5.0,119776.46,22472.54,Cash on Delivery,Sneha Reddy
+ORD1403,30/05/2025,Nicholas Martin,NORTH,Electronics,Laptop,3.0,47465.28,0.0,142395.84,35090.04,Credit Card,Mohammed Faiz
+ORD1268,24-06-2025,Dana Hernandez,NORTH,Furniture,Bookshelf,6.0,20261.18,0.0,121567.08,29600.7,Credit Card,Karthik Raja
+ORD1296,24/05/2025,Suzanne Blackburn,West,Stationery,Pen Pack,5.0,29073.75,0.0,145368.75,31023.1,Net Banking,Mohammed Faiz
+ORD1365,02/03/2026,Natalie Gonzales,east,Clothing,Jeans,9.0,40520.48,0.0,364684.32,95610.78,Credit Card,Vignesh S
+ORD1284,03-07-2026,Spencer Smith,West ,Furniture,Study Table,6.0,19507.59,15.0,99488.71,23258.35,UPI,Karthik Raja
+ORD1427,14-04-2026,Kyle Cooper,East,Electronics,Smartphone,1.0,46538.03,20.0,37230.42,6848.61,Debit Card,Ravi Teja
+ORD1232,2025-05-19,Jasmine Strong,west,Groceries,Rice Bag,7.0,12121.83,,76367.53,25865.54,UPI,Ravi Teja
+ORD1101,2026-02-20,David Carter,west,Furniture,Bookshelf,6.0,25423.85,20.0,122034.48,8304.12,UPI,Vignesh S
+ORD1371,05-02-2026,Alyssa Lynch,West,Groceries,Spices Set,6.0,14806.36,0.0,88838.16,24693.78,Debit Card,Karthik Raja
+ORD1112,21-03-2026,Brenda Mills,west,Groceries,Spices Set,8.0,3620.42,0.0,28963.36,7270.96,UPI,Mohammed Faiz
+ORD1515,2025-04-26,Laurie Jimenez,North,Clothing,T-Shirt,6.0,36156.67,15.0,184399.02,55225.98,Debit Card,Anitha Rani
+ORD1448,16/06/2026,Lori Chavez,North,Furniture,Bed Frame,8.0,27643.87,5.0,210093.41,53235.89,UPI,Karthik Raja
+ORD1137,11/03/2026,Donna Watson,West ,Stationery,Pen Pack,7.0,32159.96,10.0,202607.75,71265.77,Cash on Delivery,Ravi Teja
+ORD1053,2026-06-25,Carolyn Martinez,south,Clothing,Jacket,6.0,53498.37,10.0,288891.2,86383.76,UPI,Sneha Reddy
+ORD1239,2025-12-28,Elizabeth Fisher,West ,Electronics,Tablet,9.0,7520.28,0.0,67682.52,14087.7,UPI,Ravi Teja
+ORD1352,2025-09-04,Beth Bass,West ,Stationery,Desk Organizer,3.0,36206.16,10.0,97756.63,22403.26,Net Banking,Anitha Rani
+ORD1486,09/04/2026,David Rogers,South,Clothing,Jacket,5.0,8258.09,10.0,37161.4,8503.35,Credit Card,Priya Sharma
+ORD1336,01-11-2025,Marc Ortiz,west,Clothing,Shoes,5.0,3632.04,0.0,18160.2,6552.05,Debit Card,Ravi Teja
+ORD1407,15/10/2025,Theresa Mueller,west,Stationery,Backpack,9.0,39606.77,0.0,356460.93,79142.94,UPI,Ravi Teja
+ORD1218,17/07/2025,Dalton Pope,East,Electronics,Tablet,7.0,50730.19,15.0,301844.63,21369.12,Debit Card,Divya Menon
+ORD1176,02/08/2025,Elizabeth Crane,West,Electronics,Smartphone,5.0,40819.66,10.0,183688.47,21863.97,UPI,Ravi Teja
+ORD1461,2025-11-06,Colleen Duncan,west,Furniture,Bookshelf,6.0,53064.81,10.0,286549.97,66188.93,UPI,Karthik Raja
+ORD1194,23-06-2026,David Alvarez,NORTH,Groceries,Spices Set,1.0,43428.13,10.0,39085.32,8558.17,Debit Card,Priya Sharma
+ORD1347,2026-03-24,Kelsey Robinson,South,Furniture,Bookshelf,9.0,35390.33,0.0,318512.97,92377.35,Net Banking,Sneha Reddy
+ORD1591,05-03-2026,Jose Hebert,East,Groceries,Snacks Pack,6.0,28752.53,0.0,172515.18,62543.7,Cash on Delivery,Priya Sharma
+ORD1229,30/08/2025,Tammy Rodriguez,South,Clothing,T-Shirt,5.0,41553.57,0.0,207767.85,71053.5,UPI,Priya Sharma
+ORD1479,2026-01-09,Michele Garcia,North,Furniture,Office Chair,1.0,25739.4,5.0,24452.43,8748.5,Debit Card,Lakshmi Narayanan
+ORD1081,23/05/2025,Dr. Valerie Garcia,West ,Electronics,Smartphone,1.0,23472.21,20.0,18777.77,612.06,Cash on Delivery,Arun Kumar
+ORD1456,31-08-2025,Dakota Diaz,east,Furniture,Bed Frame,2.0,49423.78,0.0,98847.56,26120.24,Net Banking,Ravi Teja
+ORD1107,2025-10-21,Alexander Torres,north,Stationery,Desk Organizer,4.0,35782.79,0.0,143131.16,41031.16,Credit Card,Anitha Rani
+ORD1244,04/11/2025,Jeremy Dixon,North,Electronics,Smartwatch,7.0,32897.66,10.0,207255.26,50339.13,Net Banking,Sneha Reddy
+ORD1124,25/03/2026,Keith Smith,NORTH,Groceries,Beverages,4.0,24658.02,10.0,88768.87,15288.59,Cash on Delivery,Vignesh S
+ORD1206,2025-10-09,Christina Wright,NORTH,Electronics,Tablet,10.0,18362.4,10.0,165261.6,30954.0,Debit Card,Karthik Raja
+ORD1349,09/04/2026,Madison Harrison,North,Stationery,Backpack,8.0,54332.2,5.0,412924.72,145934.4,Credit Card,Sneha Reddy
+ORD1470,2025-10-07,Jacob Larson,East,Electronics,Smartphone,6.0,42794.26,5.0,243927.28,71507.92,Net Banking,Anitha Rani
+ORD1105,13/10/2025,Jonathan Harris,South,Clothing,Cap,5.0,20607.46,15.0,87581.7,24205.15,UPI,Divya Menon
+ORD1014,12-05-2025,Pamela Berry,East,Groceries,Spices Set,3.0,14561.65,0.0,43684.95,18067.26,Debit Card,Lakshmi Narayanan
+ORD1525,08-04-2026,Yvette Holmes,west,Furniture,Study Table,7.0,4172.82,5.0,27749.25,5485.47,Debit Card,Priya Sharma
+ORD1449,24/09/2025,Karen Fuller,east,Stationery,Art Kit,9.0,46668.25,5.0,399013.54,88976.68,Net Banking,Vignesh S
+ORD1465,09/03/2026,Lauren Harris,NORTH,Groceries,Spices Set,8.0,10611.9,10.0,76405.68,25682.64,Net Banking,Divya Menon
+ORD1061,2026-01-12,Jennifer Hardin,South,Stationery,Notebook Set,8.0,13982.82,0.0,111862.56,26675.52,UPI,Anitha Rani
+ORD1170,01/07/2026,Elizabeth Johnson,South,Electronics,Smartwatch,7.0,17318.83,15.0,103047.04,15134.25,Cash on Delivery,Ravi Teja
+ORD1310,30/08/2025,Michael Jimenez,NORTH,Electronics,Tablet,7.0,49799.99,0.0,348599.93,113784.79,Net Banking,Lakshmi Narayanan
+ORD1188,02/06/2026,Jason Cain,north,Clothing,T-Shirt,1.0,33590.69,15.0,28552.09,3891.98,Debit Card,Anitha Rani
+ORD1534,14-07-2026,Jennifer Moore,South,Furniture,Sofa,6.0,6575.26,15.0,33533.83,4272.85,UPI,Lakshmi Narayanan
+ORD1121,2026-03-23,Kathleen Reyes,west,Electronics,Smartphone,4.0,53392.47,20.0,170855.9,5483.66,Credit Card,Sneha Reddy
+ORD1577,14/08/2025,Heather Fuller,South,Groceries,Cooking Oil,10.0,37863.17,10.0,340768.53,106394.33,Debit Card,Anitha Rani
+ORD1271,2026-01-03,Matthew Wallace,West ,Electronics,Headphones,9.0,364.63,0.0,3281.67,1150.56,Credit Card,Arun Kumar
+ORD1067,07/04/2026,Kristina Wolf,NORTH,Furniture,Office Chair,10.0,5103.12,15.0,43376.52,8623.42,Debit Card,Mohammed Faiz
+ORD1272,20-06-2026,Danielle Berger,west,Furniture,Study Table,8.0,42327.8,10.0,304760.16,95997.92,Debit Card,Ravi Teja
+ORD1155,07/12/2025,Shari Robinson,west,Groceries,Snacks Pack,10.0,41049.17,20.0,328393.36,60247.76,Credit Card,Sneha Reddy
+ORD1415,25-04-2026,Laura Hill,NORTH,Electronics,Laptop,,,,28308.06,9815.75,,Lakshmi Narayanan
+ORD1080,03-05-2025,Marcus Hunt,West,Stationery,Pen Pack,2.0,15015.5,0.0,30031.0,10626.76,Cash on Delivery,Karthik Raja
+ORD1235,16/07/2025,James Holmes,north,Stationery,Backpack,6.0,15604.41,15.0,79582.49,7852.79,Credit Card,Vignesh S
+ORD1323,2025-12-15,Garrett Lopez,NORTH,Groceries,Spices Set,3.0,53242.64,0.0,159727.92,49394.52,Net Banking,Lakshmi Narayanan
+ORD1091,2025-07-24,Eric Malone,east,Furniture,Sofa,7.0,50085.22,0.0,350596.54,74610.34,Credit Card,Divya Menon
+ORD1180,22/05/2025,Steven Stephenson,NORTH,Groceries,Beverages,7.0,34341.51,0.0,240390.57,68555.55,Net Banking,Vignesh S
+ORD1536,2025-07-16,Lindsey Gomez,north,Furniture,Office Chair,10.0,29486.59,15.0,250636.02,47130.12,Credit Card,Ravi Teja
+ORD1141,19-07-2025,Tyler Henson,South,Furniture,Study Table,1.0,50159.05,0.0,50159.05,22416.71,UPI,Vignesh S
+ORD1322,03-07-2025,David Nguyen,west,Stationery,Desk Organizer,9.0,39346.1,20.0,283291.92,4595.58,Credit Card,Anitha Rani
+ORD1410,08/07/2026,Lindsay Parker,north,Stationery,Desk Organizer,2.0,16098.11,0.0,32196.22,14345.26,UPI,Anitha Rani
+ORD1328,21/10/2025,Melissa Mason,South,Clothing,Cap,2.0,2022.93,15.0,3438.98,968.52,Cash on Delivery,Arun Kumar
+ORD1334,12/09/2025,Annette Barnes,East,Furniture,Bookshelf,,18325.6,,139274.56,44425.6,,Sneha Reddy
+ORD1134,26-04-2025,Jerry Turner Jr.,East,Stationery,Backpack,5.0,35212.2,20.0,140848.8,18228.0,Credit Card,Arun Kumar
+ORD1027,04-01-2026,Melissa Robertson,NORTH,Clothing,T-Shirt,7.0,25554.36,15.0,152048.44,11323.24,UPI,Ravi Teja
+ORD1324,07-07-2026,Ashley Rivers,South,Electronics,Smartwatch,4.0,2740.13,0.0,10960.52,4890.68,Cash on Delivery,Karthik Raja
+ORD1266,11-06-2025,Danny Silva,east,Groceries,Rice Bag,2.0,28959.87,0.0,57919.74,20134.08,Debit Card,Lakshmi Narayanan
+ORD1513,25-03-2026,Karen Glover,west,Electronics,Smartwatch,8.0,14264.04,10.0,102701.09,39628.93,Credit Card,Anitha Rani
+ORD1169,27-05-2026,David Wright,West ,Stationery,Desk Organizer,7.0,46552.75,15.0,276988.86,38923.48,UPI,Ravi Teja
+ORD1204,2026-02-22,Sarah Beck,north,Clothing,Jacket,10.0,40067.99,5.0,380645.9,92469.0,Net Banking,Ravi Teja
+ORD1102,17-11-2025,Jeremy Baker,East,Furniture,Study Table,7.0,3700.61,0.0,25904.27,8537.48,UPI,Vignesh S
+ORD1287,10/08/2025,Lydia Schwartz,North,Stationery,Backpack,7.0,1725.12,15.0,10264.46,1908.91,Cash on Delivery,Priya Sharma
+ORD1144,2025-11-13,Maria Mitchell,south,Groceries,Beverages,2.0,40835.26,5.0,77586.99,29087.13,UPI,Arun Kumar
+ORD1201,2026-07-10,,East,Clothing,Cap,,,,84575.34,25188.26,,Priya Sharma
+ORD1568,07/04/2026,Matthew Bradley,East,Groceries,Snacks Pack,10.0,25955.49,0.0,259554.9,69188.5,Debit Card,Priya Sharma
+ORD1043,22-04-2026,Natalie Perez,East,Clothing,Shoes,3.0,29582.45,10.0,79872.62,18401.87,Credit Card,Karthik Raja
+ORD1261,28/04/2026,Mark Riggs,North,Clothing,Jacket,7.0,29007.77,10.0,182748.95,51550.4,Cash on Delivery,Vignesh S
+ORD1254,11/05/2025,Christopher Mayer,West ,Clothing,T-Shirt,4.0,18451.6,0.0,73806.4,23757.36,Cash on Delivery,Arun Kumar
+ORD1399,08-04-2026,Savannah Blair,West,Furniture,Office Chair,4.0,29596.17,0.0,118384.68,25676.12,Debit Card,Ravi Teja
+ORD1402,2025-04-30,Matthew Roth,North,Stationery,Desk Organizer,8.0,22419.36,15.0,152451.65,33858.61,UPI,Vignesh S
+ORD1494,2025-08-22,Denise Daniels,south,Stationery,Notebook Set,4.0,12110.59,20.0,38753.89,1131.93,Cash on Delivery,Priya Sharma
+ORD1406,2025-10-05,Lori Butler,West,Groceries,Beverages,3.0,47769.37,15.0,121811.89,38213.32,Net Banking,Divya Menon
+ORD1028,27-01-2026,Amy Lam,West ,Electronics,Smartphone,10.0,49781.14,20.0,398249.12,42829.42,Cash on Delivery,Sneha Reddy
+ORD1291,30/05/2025,Brianna Johnson,north,Groceries,Cooking Oil,7.0,19463.43,15.0,115807.41,37545.52,Net Banking,Lakshmi Narayanan
+ORD1243,14-07-2025,Brian Anderson,West,Furniture,Bed Frame,10.0,12624.71,0.0,126247.1,52164.7,Cash on Delivery,Ravi Teja
+ORD1531,26-09-2025,Rose Jackson,South,Clothing,Shoes,8.0,42213.41,,337707.28,67738.0,Net Banking,Priya Sharma
+ORD1433,21/05/2026,Travis Browning,West,Clothing,Shoes,3.0,18547.64,0.0,55642.92,23883.33,Debit Card,Arun Kumar
+ORD1132,29/04/2026,Stacie Warner,south,Electronics,Headphones,9.0,34693.23,5.0,296627.12,67293.53,Cash on Delivery,Sneha Reddy
+ORD1493,2026-05-27,Amanda May,west,Electronics,Tablet,2.0,53115.58,0.0,106231.16,42186.84,UPI,Vignesh S
+ORD1592,21/06/2025,Amanda Park,North,Clothing,Jacket,7.0,33592.97,10.0,211635.71,36097.83,Net Banking,Vignesh S
+ORD1317,29-03-2026,Hannah Murphy,North,Clothing,Shoes,3.0,16567.26,0.0,49701.78,15775.29,UPI,Divya Menon
+ORD1505,2026-01-13,Harold Atkins,South,Furniture,Bookshelf,7.0,51284.19,0.0,358989.33,141443.47,Cash on Delivery,Sneha Reddy
+ORD1418,24-07-2025,Tara Young,North,Stationery,Desk Organizer,2.0,17936.29,0.0,35872.58,14671.64,Debit Card,Karthik Raja
+ORD1247,2025-10-12,Brandy Vincent,South,Stationery,Pen Pack,2.0,17940.61,0.0,35881.22,11618.56,UPI,Vignesh S
+ORD1040,2026-03-04,Jacob Jackson,East,Groceries,Spices Set,7.0,18750.52,0.0,131253.64,47362.42,Credit Card,Sneha Reddy
+ORD1321,20/07/2025,Michael Anthony,north,Stationery,Desk Organizer,2.0,40496.93,10.0,72894.47,16869.77,Cash on Delivery,Ravi Teja
+ORD1159,2026-01-14,James Mcintosh,West,Clothing,Jeans,4.0,27482.61,0.0,109930.44,23670.48,Debit Card,Priya Sharma
+ORD1230,01/12/2025,Tracy Gonzalez,NORTH,Groceries,Snacks Pack,7.0,49306.54,0.0,345145.78,83497.4,Credit Card,Anitha Rani
+ORD1097,2026-07-11,Ronnie Mann,south,Furniture,Sofa,1.0,20749.89,5.0,19712.4,7975.33,UPI,Priya Sharma
+ORD1209,2025-08-07,Martha Ritter,west,Furniture,Bookshelf,9.0,37702.44,5.0,322355.86,106305.01,Debit Card,Anitha Rani
+ORD1547,29-09-2025,James Brown,south,Furniture,Sofa,6.0,45510.48,15.0,232103.45,35416.19,Cash on Delivery,Sneha Reddy
+ORD1152,06-01-2026,Nicole Gutierrez,north,Furniture,Study Table,4.0,6291.54,0.0,25166.16,5352.52,Net Banking,Anitha Rani
+ORD1111,14/05/2025,Stephanie Burton,north,Furniture,Office Chair,6.0,22583.37,0.0,135500.22,54703.32,UPI,Arun Kumar
+ORD1016,2026-01-10,Ryan Duffy,north,Groceries,Beverages,7.0,5829.01,15.0,34682.61,8156.11,UPI,Anitha Rani
+ORD1008,27-12-2025,Anthony Harris,East,Groceries,Beverages,1.0,52916.75,0.0,52916.75,13697.89,Net Banking,Sneha Reddy
+ORD1559,10/05/2025,Gloria Moore,South,Groceries,Cooking Oil,10.0,17769.94,0.0,177699.4,47562.0,Cash on Delivery,Arun Kumar
+ORD1319,2025-07-10,Raymond Riley,west,Stationery,Art Kit,7.0,14470.3,0.0,101292.1,41010.62,Credit Card,Divya Menon
+ORD1472,18/06/2025,Rose Glenn,NORTH,Clothing,Cap,7.0,42626.66,15.0,253628.63,60859.55,UPI,Arun Kumar
+ORD1539,2025-09-09,Laurie Barnett,south,Clothing,Shoes,8.0,48130.64,0.0,385045.12,167977.84,UPI,Karthik Raja
+ORD1142,25-04-2026,Susan Shepard,NORTH,Furniture,Bed Frame,10.0,35401.75,15.0,300914.88,49423.48,Debit Card,Karthik Raja
+ORD1485,2026-05-07,Jennifer Pugh,north,Stationery,Desk Organizer,6.0,37319.18,0.0,223915.08,59887.56,Net Banking,Karthik Raja
+ORD1419,2026-01-23,Julie Clark,west,Clothing,Jeans,5.0,22293.96,0.0,111469.8,22627.3,Debit Card,Divya Menon
+ORD1079,15-03-2026,Julian Alexander,East,Furniture,Sofa,5.0,18700.44,0.0,93502.2,30431.55,UPI,Mohammed Faiz
+ORD1215,28-01-2026,Jacob Thomas,West,Clothing,Jacket,9.0,33451.44,0.0,301062.96,132950.97,Debit Card,Lakshmi Narayanan
+ORD1482,24-10-2025,Kevin Callahan,north,Stationery,Notebook Set,9.0,30955.07,10.0,250736.07,56098.02,Credit Card,Mohammed Faiz
+ORD1276,09/12/2025,Robin Thompson,West ,Furniture,Sofa,10.0,21303.26,0.0,213032.6,84145.3,Credit Card,Anitha Rani
+ORD1134,26-04-2025,Jerry Turner Jr.,East,Stationery,Backpack,5.0,35212.2,20.0,140848.8,18228.0,Credit Card,Arun Kumar
+ORD1446,16/06/2026,,South,Clothing,Shoes,,,,317535.6,121270.86,,Sneha Reddy
+ORD1057,17-12-2025,Jessica Wiggins,west,Groceries,Cooking Oil,5.0,39869.94,15.0,169447.24,52590.84,Cash on Delivery,Mohammed Faiz
+ORD1386,17-11-2025,Ashley White,West,Clothing,Jacket,4.0,14707.41,5.0,55888.16,22188.64,Credit Card,Divya Menon
+ORD1355,2026-03-15,David Turner,west,Electronics,Laptop,10.0,7507.75,0.0,75077.5,23588.0,UPI,Karthik Raja
+ORD1583,26/02/2026,Aaron Flowers,NORTH,Groceries,Rice Bag,3.0,10742.76,0.0,32228.28,13499.91,Cash on Delivery,Anitha Rani
+ORD1055,2026-05-01,Miss Hayley Dunn,east,Electronics,Laptop,5.0,44964.88,0.0,224824.4,78716.0,Credit Card,Karthik Raja
+ORD1214,2026-04-09,Ashley Carlson,East,Groceries,Snacks Pack,2.0,20536.01,5.0,39018.42,8344.32,Debit Card,Arun Kumar
+ORD1192,2025-08-20,Emily Hill,West ,Furniture,Sofa,2.0,18299.66,0.0,36599.32,9944.2,Credit Card,Arun Kumar
+ORD1553,2025-08-02,Shaun Washington,East,Furniture,Office Chair,8.0,37670.66,0.0,301365.28,113013.76,Cash on Delivery,Mohammed Faiz
+ORD1454,05/06/2026,William Brown,north,Groceries,Snacks Pack,3.0,11835.96,15.0,30181.7,10066.94,Debit Card,Arun Kumar
+ORD1466,24-05-2025,Jennifer Griffith,South,Electronics,Tablet,1.0,24207.97,0.0,24207.97,6111.07,Net Banking,Divya Menon
+ORD1269,07-06-2025,Shelby Casey,South,Clothing,Cap,7.0,34765.9,10.0,219025.17,67537.26,Debit Card,Divya Menon
+ORD1175,05/07/2026,Robert Hall,East,Clothing,Jacket,7.0,22072.68,0.0,154508.76,66624.74,Debit Card,Karthik Raja
+ORD1126,23-02-2026,Jose Marshall,north,Electronics,Smartphone,2.0,50728.61,0.0,101457.22,25931.56,Credit Card,Mohammed Faiz
+ORD1475,2025-12-11,Kimberly Smith,South,Furniture,Study Table,6.0,21136.21,0.0,126817.26,53958.84,Cash on Delivery,Anitha Rani
+ORD1463,22-07-2025,Brandon Franklin,east,Electronics,Headphones,2.0,32232.86,5.0,61242.43,19495.93,UPI,Arun Kumar
+ORD1331,2026-01-08,Jennifer Perez,north,Electronics,Headphones,3.0,26871.29,5.0,76583.18,14650.4,UPI,Lakshmi Narayanan
+ORD1059,11/08/2025,Deanna Barnes,west,Electronics,Laptop,3.0,35096.03,0.0,105288.09,37466.28,Credit Card,Arun Kumar
+ORD1509,2025-10-16,,west,Clothing,Jacket,,,,207070.64,64461.68,,Anitha Rani
+ORD1153,28/10/2025,Jamie Morgan,East,Electronics,Smartphone,2.0,43589.41,15.0,74102.0,21685.88,Cash on Delivery,Karthik Raja
+ORD1177,2025-12-04,Daniel Butler,East,Furniture,Office Chair,4.0,25883.35,10.0,93180.06,17582.42,Cash on Delivery,Anitha Rani
+ORD1350,02/01/2026,Victor Gomez,NORTH,Stationery,Backpack,1.0,22920.15,15.0,19482.13,2726.73,Credit Card,Arun Kumar
+ORD1161,13/06/2025,Joseph Fleming,South,Clothing,Jeans,5.0,14586.27,10.0,65638.22,16387.87,Cash on Delivery,Ravi Teja
+ORD1514,09-03-2026,Bethany Pitts,East,Electronics,Tablet,4.0,42525.12,15.0,144585.41,25305.49,UPI,Vignesh S
+ORD1593,22/04/2026,Joshua Montes,NORTH,Electronics,Headphones,9.0,808.03,0.0,7272.27,2749.05,Cash on Delivery,Arun Kumar
+ORD1384,25-01-2026,Lori Horton,East,Furniture,Bookshelf,8.0,28710.05,0.0,229680.4,67598.08,Cash on Delivery,Karthik Raja
+ORD1329,03/02/2026,Charles Munoz,NORTH,Stationery,Art Kit,,43546.1,,82737.59,32432.77,,Mohammed Faiz
+ORD1442,06-09-2025,Norma Garcia,North,Furniture,Office Chair,5.0,8077.27,10.0,36347.72,4866.57,Cash on Delivery,Ravi Teja
+ORD1114,12/01/2026,Melanie Steele,South,Clothing,Cap,6.0,22862.29,0.0,137173.74,32090.22,Cash on Delivery,Vignesh S
+ORD1369,2025-11-21,Mary Pittman,East,Stationery,Desk Organizer,2.0,29216.76,20.0,46746.82,7358.74,UPI,Divya Menon
+ORD1596,25-06-2025,Meagan Young,east,Electronics,Smartphone,7.0,46088.4,0.0,322618.8,84844.69,Cash on Delivery,Priya Sharma
+ORD1535,02-09-2025,Kathy Lopez,West,Furniture,Bookshelf,5.0,35732.48,0.0,178662.4,43701.95,Debit Card,Arun Kumar
+ORD1333,13-05-2026,Margaret Gibson,West ,Electronics,Headphones,6.0,29125.03,0.0,174750.18,39581.58,Credit Card,Divya Menon
+ORD1597,2025-08-11,Jill Boyle,north,Furniture,Bed Frame,3.0,53727.0,0.0,161181.0,69142.38,Credit Card,Arun Kumar
+ORD1440,10-03-2026,Victoria Brown,north,Electronics,Smartwatch,8.0,20100.18,0.0,160801.44,70070.08,Debit Card,Vignesh S
+ORD1054,02-07-2025,Renee Thomas,South,Furniture,Office Chair,6.0,21082.22,5.0,120168.65,41776.67,UPI,Mohammed Faiz
+ORD1434,23/05/2025,Jennifer Wilson,east,Clothing,Jacket,2.0,54586.48,0.0,109172.96,29990.44,Debit Card,Divya Menon
+ORD1401,18/06/2026,Vincent Love,south,Electronics,Smartwatch,10.0,45312.76,0.0,453127.6,172918.4,UPI,Divya Menon
+ORD1361,2025-06-28,Ricardo Reed,south,Furniture,Bed Frame,3.0,26333.81,20.0,63201.14,4558.34,Net Banking,Priya Sharma
+ORD1224,2025-07-22,Christina Smith,east,Electronics,Tablet,6.0,48895.61,0.0,293373.66,74933.88,Credit Card,Priya Sharma
+ORD1185,02-07-2026,Howard Underwood,North,Electronics,Headphones,7.0,12994.54,0.0,90961.78,30171.05,Cash on Delivery,Anitha Rani
+ORD1024,27/05/2026,Brittany Thompson,East,Clothing,Shoes,5.0,10771.43,10.0,48471.44,5971.19,Net Banking,Priya Sharma
+ORD1360,27/06/2026,Danielle Garcia,south,Electronics,Headphones,7.0,13414.33,0.0,93900.31,37484.86,Net Banking,Anitha Rani
+ORD1499,2025-06-30,Carlos Carter,West,Furniture,Office Chair,5.0,16778.59,5.0,79698.3,18943.65,Credit Card,Anitha Rani
+ORD1458,2025-05-20,Elaine Irwin,East,Furniture,Bookshelf,2.0,19881.83,10.0,35787.29,4226.63,Credit Card,Mohammed Faiz
+ORD1018,10-02-2026,Samantha Mitchell MD,south,Stationery,Notebook Set,2.0,48107.13,10.0,86592.83,24625.33,Net Banking,Lakshmi Narayanan
+ORD1362,02-07-2025,Rebecca Jackson,West ,Clothing,T-Shirt,8.0,47984.72,0.0,383877.76,157236.56,Debit Card,Anitha Rani
+ORD1356,2025-11-26,Mark Hopkins,west,Stationery,Backpack,3.0,49671.73,20.0,119212.15,9769.93,Credit Card,Sneha Reddy
+ORD1087,20-04-2026,Scott Jones,east,Groceries,Snacks Pack,1.0,1345.04,5.0,1277.79,240.48,Credit Card,Karthik Raja
+ORD1390,04-11-2025,Taylor Brown,North,Electronics,Laptop,8.0,20960.26,10.0,150913.87,41303.79,Credit Card,Lakshmi Narayanan
+ORD1464,03/12/2025,Daniel Salazar,West ,Clothing,Cap,6.0,36231.75,0.0,217390.5,93946.26,UPI,Vignesh S
+ORD1520,2026-05-12,Mr. Clinton Torres Jr.,NORTH,Clothing,Shoes,1.0,31336.98,20.0,25069.58,6564.49,Debit Card,Karthik Raja
+ORD1382,07/09/2025,Colton Morse,north,Electronics,Headphones,6.0,36515.79,10.0,197185.27,48126.73,Net Banking,Vignesh S
+ORD1168,07/09/2025,Tyler Newman,North,Stationery,Backpack,8.0,1363.13,0.0,10905.04,3261.44,UPI,Vignesh S
+ORD1051,2025-11-26,Richard Cook,north,Furniture,Office Chair,2.0,34455.84,0.0,68911.68,23589.48,Cash on Delivery,Mohammed Faiz
+ORD1210,10/06/2025,Robert Pittman,South,Groceries,Cooking Oil,4.0,17124.45,0.0,68497.8,19219.44,Net Banking,Lakshmi Narayanan
+ORD1584,2026-04-09,Andrew Dickerson,West,Groceries,Spices Set,8.0,26097.78,0.0,208782.24,69345.6,Debit Card,Mohammed Faiz
+ORD1589,2025-11-01,Melissa Rodgers,west,Clothing,Cap,10.0,37297.05,0.0,372970.5,93144.1,Debit Card,Vignesh S
+ORD1186,29-04-2026,Anthony Wells,North,Furniture,Sofa,4.0,27474.93,10.0,98909.75,21990.91,UPI,Sneha Reddy
+ORD1312,04-03-2026,Lori Kelly,west,Groceries,Beverages,4.0,12122.4,0.0,48489.6,21786.36,Cash on Delivery,Ravi Teja
+ORD1193,2025-04-26,Sydney Walters,North,Groceries,Spices Set,7.0,30065.25,0.0,210456.75,73739.75,Credit Card,Divya Menon
+ORD1524,2025-05-16,Kathleen Knapp,south,Clothing,Shoes,2.0,2979.75,20.0,4767.6,1334.78,Credit Card,Karthik Raja
+ORD1030,2025-10-21,Mark Brown,West ,Groceries,Cooking Oil,4.0,1685.46,0.0,6741.84,2540.04,Net Banking,Karthik Raja
+ORD1066,11/06/2025,Danielle Hill,south,Groceries,Rice Bag,,,,101298.2,15618.35,,Divya Menon
+ORD1197,2026-03-23,Patricia Lawson,West,Clothing,T-Shirt,7.0,31213.35,10.0,196644.1,25462.18,Debit Card,Mohammed Faiz
+ORD1298,11-05-2026,Madison Bryan,South,Electronics,Tablet,5.0,9723.01,0.0,48615.05,10094.75,Debit Card,Karthik Raja
+ORD1498,12-12-2025,John Ferguson,west,Electronics,Headphones,2.0,7951.43,0.0,15902.86,4284.06,Net Banking,Anitha Rani
+ORD1131,27/06/2025,Tiffany Anderson,west,Clothing,T-Shirt,9.0,2814.15,20.0,20261.88,4053.78,Debit Card,Lakshmi Narayanan
+ORD1233,29/01/2026,Caitlin Floyd,NORTH,Furniture,Bed Frame,2.0,45619.05,10.0,82114.29,15263.01,UPI,Ravi Teja
+ORD1590,03-05-2026,Jodi Brown,East,Furniture,Bookshelf,2.0,7608.73,20.0,12173.97,93.27,Cash on Delivery,Anitha Rani
+ORD1555,17/07/2025,Donna Hoffman,NORTH,Stationery,Notebook Set,2.0,17483.0,20.0,27972.8,4092.28,UPI,Ravi Teja
+ORD1303,2026-05-13,Amanda Gutierrez,south,Groceries,Cooking Oil,1.0,3459.2,0.0,3459.2,1293.82,Cash on Delivery,Priya Sharma
+ORD1580,2025-07-23,James Williams,West,Furniture,Bookshelf,7.0,50891.52,0.0,356240.64,116811.24,Credit Card,Priya Sharma
+ORD1015,2026-05-23,Michael Wheeler,West,Clothing,Jeans,9.0,52269.78,15.0,399863.82,61602.51,Debit Card,Vignesh S
+ORD1326,20/03/2026,Craig Little,north,Furniture,Bookshelf,6.0,44255.42,15.0,225702.64,34484.74,UPI,Sneha Reddy
+ORD1457,14-07-2026,Dr. Anne Roberts DVM,south,Groceries,Spices Set,5.0,39204.35,20.0,156817.4,19437.85,Debit Card,Divya Menon
+ORD1270,22-10-2025,Adam Newman,North,Groceries,Cooking Oil,1.0,34710.89,10.0,31239.8,11223.59,Cash on Delivery,Arun Kumar
+ORD1586,2026-04-16,Thomas Brady,West,Groceries,Snacks Pack,6.0,38817.15,20.0,186322.32,35406.12,Debit Card,Mohammed Faiz
+ORD1340,22-06-2026,Ashley Andrews,West,Furniture,Bookshelf,3.0,7588.76,0.0,22766.28,5186.37,Cash on Delivery,Anitha Rani
+ORD1358,02-05-2026,Rachel Taylor,East,Electronics,Laptop,1.0,3739.32,15.0,3178.42,267.68,Credit Card,Divya Menon
+ORD1135,26/09/2025,Ryan Smith,North,Furniture,Study Table,5.0,33940.46,5.0,161217.18,50160.33,UPI,Anitha Rani
+ORD1264,11-12-2025,Bonnie Perez,south,Electronics,Laptop,5.0,31136.67,5.0,147899.18,50604.13,Debit Card,Lakshmi Narayanan
+ORD1445,30-04-2025,Chloe Johnson,south,Furniture,Bed Frame,1.0,9043.9,15.0,7687.31,1536.3,Credit Card,Lakshmi Narayanan
+ORD1416,2026-05-13,Melinda Mcintyre,north,Clothing,T-Shirt,6.0,40060.17,15.0,204306.87,62260.47,Net Banking,Arun Kumar
+ORD1523,25/07/2025,Thomas Smith,West ,Groceries,Cooking Oil,2.0,32269.54,5.0,61312.13,13068.91,UPI,Ravi Teja
+ORD1237,2026-06-02,Justin Todd,north,Stationery,Desk Organizer,1.0,19685.2,5.0,18700.94,3106.64,Net Banking,Divya Menon
+ORD1490,05-10-2025,Andrea Hamilton,West,Clothing,T-Shirt,6.0,21118.72,0.0,126712.32,42990.96,Debit Card,Sneha Reddy
+ORD1108,2025-08-07,Kendra Christensen,South,Furniture,Sofa,6.0,2363.85,0.0,14183.1,5556.6,Debit Card,Lakshmi Narayanan
+ORD1569,11-09-2025,Brandon Thompson,South,Stationery,Desk Organizer,9.0,3904.11,5.0,33380.14,10396.93,UPI,Divya Menon
+ORD1467,2025-05-19,Frances Wilkinson,north,Stationery,Backpack,1.0,50609.0,15.0,43017.65,7425.48,Net Banking,Divya Menon
+ORD1104,03-07-2026,Howard Smith,north,Furniture,Sofa,8.0,34173.87,15.0,232382.32,65960.16,Net Banking,Karthik Raja
+ORD1557,24/05/2025,Roger Bell,east,Groceries,Beverages,4.0,52608.4,10.0,189390.24,30993.08,UPI,Ravi Teja
+ORD1342,03-05-2026,Jennifer Gould,NORTH,Stationery,Backpack,2.0,50679.16,10.0,91222.49,12041.93,Net Banking,Lakshmi Narayanan
+ORD1579,11-03-2026,Andrew Martin,north,Stationery,Pen Pack,4.0,33220.25,20.0,106304.8,26509.84,Cash on Delivery,Lakshmi Narayanan
+ORD1251,2026-03-31,Steven Hill,south,Groceries,Spices Set,9.0,51266.14,5.0,438325.5,170264.1,Cash on Delivery,Lakshmi Narayanan
+ORD1227,2025-12-29,Susan Davis,south,Furniture,Study Table,1.0,15020.23,20.0,12016.18,2641.49,Cash on Delivery,Priya Sharma
+ORD1025,07-08-2025,John Lawrence,West ,Furniture,Office Chair,4.0,25933.89,0.0,103735.56,41380.8,Credit Card,Anitha Rani
+ORD1136,28/03/2026,Barbara House,north,Furniture,Bed Frame,1.0,1372.58,0.0,1372.58,423.06,Debit Card,Sneha Reddy
+ORD1049,26/11/2025,Rebecca Miller,west,Groceries,Rice Bag,7.0,36159.54,10.0,227805.1,35777.18,Net Banking,Divya Menon
+ORD1293,07-05-2025,Michael Walters,west,Stationery,Backpack,3.0,31115.56,0.0,93346.68,28700.25,Net Banking,Vignesh S
+ORD1241,08/11/2025,Malik Burns,north,Stationery,Desk Organizer,8.0,28831.68,15.0,196055.42,43581.26,UPI,Arun Kumar
+ORD1174,2026-04-18,Kathy Harris,West ,Groceries,Beverages,4.0,54466.75,0.0,217867.0,76662.32,Net Banking,Arun Kumar
+ORD1046,2025-11-12,Virginia Friedman,south,Stationery,Pen Pack,1.0,29051.29,0.0,29051.29,6259.64,Credit Card,Ravi Teja
+ORD1283,2026-04-14,Deborah May,west,Furniture,Study Table,2.0,10916.85,10.0,19650.33,3083.97,Cash on Delivery,Anitha Rani
+ORD1203,2025-11-12,Jason Oliver,West,Electronics,Tablet,2.0,21483.84,0.0,42967.68,11499.84,Debit Card,Arun Kumar
+ORD1428,2025-12-14,Andrew Mooney,West,Groceries,Beverages,3.0,14372.93,15.0,36650.97,2833.62,Debit Card,Ravi Teja
+ORD1543,10-07-2025,Samantha Austin,east,Groceries,Beverages,4.0,34291.29,20.0,109732.13,11540.57,UPI,Arun Kumar
+ORD1083,2025-06-22,Thomas Fuentes,South,Stationery,Notebook Set,8.0,4812.44,20.0,30799.62,9244.26,Debit Card,Arun Kumar
+ORD1118,18/04/2026,Kathryn Nichols,East,Groceries,Cooking Oil,5.0,7096.77,0.0,35483.85,7313.7,Credit Card,Lakshmi Narayanan
+ORD1455,01/06/2026,,NORTH,Stationery,Pen Pack,,,,238755.6,73195.1,,Divya Menon
+ORD1211,2026-06-10,Edward Wilson,South,Electronics,Smartwatch,8.0,29799.82,10.0,214558.7,35367.9,Cash on Delivery,Lakshmi Narayanan
+ORD1123,2026-02-08,Charles King,North,Furniture,Sofa,7.0,36287.52,5.0,241312.01,69626.23,Credit Card,Lakshmi Narayanan
+ORD1354,17/08/2025,Cody Smith,NORTH,Furniture,Bookshelf,1.0,30763.54,0.0,30763.54,8803.29,UPI,Vignesh S
+ORD1166,14-06-2025,Joseph Aguilar,south,Electronics,Smartphone,7.0,8430.16,0.0,59011.12,14828.17,Cash on Delivery,Karthik Raja
+ORD1304,07-11-2025,Hannah Bush,north,Furniture,Bookshelf,8.0,25855.97,0.0,206847.76,78110.56,Credit Card,Arun Kumar
+ORD1189,05/04/2026,Andrew Brown,north,Groceries,Cooking Oil,1.0,11852.9,5.0,11260.25,2888.32,Net Banking,Sneha Reddy
+ORD1552,26/06/2026,James Higgins,NORTH,Clothing,Cap,1.0,5906.45,5.0,5611.13,2232.85,Credit Card,Mohammed Faiz
+ORD1502,11/02/2026,Michael Murray,south,Furniture,Office Chair,3.0,26554.32,20.0,63730.37,344.51,Credit Card,Lakshmi Narayanan
+ORD1092,02/09/2025,Cassandra Reed,West,Electronics,Tablet,3.0,22933.86,15.0,58481.34,19606.11,Net Banking,Priya Sharma
+ORD1138,18-10-2025,Ms. Heather Patterson MD,NORTH,Furniture,Office Chair,4.0,38954.87,5.0,148028.51,58595.75,Net Banking,Vignesh S
+ORD1056,2025-06-22,Wesley Santos,West ,Clothing,Jeans,2.0,32269.24,10.0,58084.63,8821.65,Cash on Delivery,Sneha Reddy
+ORD1294,04/03/2026,Andrea Garza,North,Stationery,Backpack,1.0,6286.19,20.0,5028.95,351.28,Debit Card,Lakshmi Narayanan
+ORD1088,18-05-2026,Gerald Tran,east,Furniture,Sofa,6.0,12589.22,0.0,75535.32,20851.08,Net Banking,Vignesh S
+ORD1439,06/06/2026,Amber Hartman,south,Electronics,Tablet,10.0,18312.57,0.0,183125.7,38555.1,Cash on Delivery,Mohammed Faiz
+ORD1339,12/05/2025,Candace Casey,west,Stationery,Art Kit,6.0,3465.63,0.0,20793.78,5865.12,Net Banking,Divya Menon
+ORD1139,16-05-2025,Ruben Mitchell,West ,Clothing,T-Shirt,1.0,35525.36,10.0,31972.82,4505.71,Cash on Delivery,Lakshmi Narayanan
+ORD1288,18/02/2026,Julie Franco,west,Furniture,Study Table,6.0,10479.05,0.0,62874.3,27223.32,Net Banking,Divya Menon
+ORD1318,03/07/2025,Mary Harmon,East,Groceries,Rice Bag,3.0,36377.45,0.0,109132.35,33970.8,Debit Card,Divya Menon
+ORD1023,18/05/2026,,East,Furniture,Study Table,,,,285124.28,114055.55,,Arun Kumar
+ORD1164,07-08-2025,Maria Torres,NORTH,Furniture,Bed Frame,4.0,14821.43,20.0,47428.58,4399.5,UPI,Divya Menon
+ORD1573,13/03/2026,Jamie Stout,west,Furniture,Sofa,2.0,51147.8,0.0,102295.6,37663.68,UPI,Anitha Rani
+ORD1554,2026-04-16,Christopher Howard,North,Electronics,Smartphone,7.0,38404.96,15.0,228509.51,15893.33,Net Banking,Ravi Teja
+ORD1128,09/07/2026,Alicia Stevens,NORTH,Clothing,Jeans,4.0,3743.56,0.0,14974.24,4453.16,Net Banking,Lakshmi Narayanan
+ORD1473,2025-09-16,Jane Potter,West,Electronics,Smartphone,10.0,29289.92,,292899.2,131136.5,Credit Card,Divya Menon
+ORD1240,12-01-2026,Matthew Griffin,South,Electronics,Headphones,5.0,30611.51,0.0,153057.55,68131.6,Net Banking,Arun Kumar
+ORD1315,04-06-2026,Jamie Henson,NORTH,Electronics,Tablet,6.0,28495.38,5.0,162423.67,26872.75,Cash on Delivery,Lakshmi Narayanan
+ORD1404,2026-05-17,,west,Furniture,Sofa,,,,126176.62,16749.22,,Ravi Teja
+ORD1262,13-01-2026,Emily Smith,east,Groceries,Snacks Pack,3.0,29597.55,20.0,71034.12,18979.65,Debit Card,Divya Menon
+ORD1098,05-02-2026,Gregory Brown,East,Stationery,Backpack,6.0,15086.46,10.0,81466.88,30695.24,Net Banking,Karthik Raja
+ORD1411,2025-11-03,Jamie Cohen,West,Clothing,Jacket,10.0,32177.43,20.0,257419.44,73329.64,Net Banking,Divya Menon
+ORD1437,2025-07-05,Wendy Walker,West,Furniture,Sofa,9.0,646.86,20.0,4657.39,1200.22,Debit Card,Karthik Raja
+ORD1532,2025-09-15,Samantha Hunt,West,Electronics,Tablet,3.0,48668.22,10.0,131404.19,35742.44,Debit Card,Anitha Rani
+ORD1430,02/11/2025,Pamela Fuentes,West ,Furniture,Study Table,4.0,32381.27,10.0,116572.57,37671.01,Credit Card,Vignesh S
+ORD1202,2025-06-01,Jonathan Mckinney,North,Clothing,Cap,8.0,25412.8,0.0,203302.4,45055.84,Credit Card,Arun Kumar
+ORD1003,02-11-2025,Becky Walker,north,Furniture,Office Chair,9.0,47236.99,0.0,425132.91,146762.37,Debit Card,Karthik Raja
+ORD1366,2026-05-27,Deborah Young,North,Clothing,Shoes,6.0,53883.8,0.0,323302.8,98181.06,Credit Card,Ravi Teja
+ORD1345,21-10-2025,Jason Fisher,north,Groceries,Beverages,4.0,49122.22,0.0,196488.88,45974.88,UPI,Divya Menon
+ORD1450,28-06-2025,Anthony Reeves,West ,Stationery,Backpack,2.0,14396.01,20.0,23033.62,7113.46,Net Banking,Sneha Reddy
+ORD1146,2025-09-26,Patrick Cherry,South,Clothing,Jeans,2.0,48420.48,0.0,96840.96,39468.26,UPI,Sneha Reddy
+ORD1306,2026-04-28,Aaron Harris,south,Groceries,Beverages,4.0,43145.61,0.0,172582.44,77303.88,Debit Card,Karthik Raja
+ORD1019,19/02/2026,Joel Jackson,West,Clothing,Shoes,2.0,6477.14,5.0,12306.57,1965.49,Cash on Delivery,Karthik Raja
+ORD1451,2025-12-30,Seth Adams,West ,Stationery,Backpack,5.0,53929.7,0.0,269648.5,62315.75,Cash on Delivery,Priya Sharma
+ORD1260,10/11/2025,Patrick Williams,West,Furniture,Sofa,5.0,48020.96,10.0,216094.32,77372.22,Net Banking,Sneha Reddy
+ORD1373,10/12/2025,Dr. Andrew Robbins,NORTH,Stationery,Art Kit,7.0,53515.56,5.0,355878.47,78578.16,Credit Card,Divya Menon
+ORD1190,13/06/2026,Paul Roach,east,Groceries,Spices Set,9.0,42416.01,0.0,381744.09,144666.63,Net Banking,Mohammed Faiz
+ORD1587,02-06-2025,Jennifer Adkins,east,Electronics,Laptop,8.0,19592.81,15.0,133231.11,19112.55,Cash on Delivery,Lakshmi Narayanan
+ORD1571,2026-01-02,Jonathan Phillips,NORTH,Stationery,Desk Organizer,7.0,1446.35,0.0,10124.45,3469.34,Debit Card,Karthik Raja
+ORD1196,04/11/2025,Timothy White PhD,NORTH,Electronics,Headphones,3.0,43291.72,10.0,116887.64,22399.16,Cash on Delivery,Arun Kumar
+ORD1140,20-06-2026,Derek Dixon,North,Stationery,Art Kit,4.0,9205.69,0.0,36822.76,16165.16,Cash on Delivery,Ravi Teja
+ORD1082,2025-08-22,Richard Nelson,South,Electronics,Smartwatch,9.0,47072.13,5.0,402466.71,143144.13,UPI,Ravi Teja
+ORD1376,06-11-2025,Julian Serrano,East,Groceries,Spices Set,1.0,26119.84,15.0,22201.86,2262.81,Debit Card,Mohammed Faiz
+ORD1377,03-09-2025,Jennifer Gordon,south,Groceries,Cooking Oil,7.0,19632.89,0.0,137430.23,48323.1,Debit Card,Sneha Reddy
+ORD1084,2025-08-19,Thomas Duncan,north,Clothing,Jeans,5.0,29124.68,5.0,138342.23,32816.88,Credit Card,Karthik Raja
+ORD1330,24-10-2025,Susan Jordan,south,Clothing,Shoes,3.0,32419.1,0.0,97257.3,30674.13,Cash on Delivery,Arun Kumar
+ORD1570,2026-05-12,Matthew Rodriguez,West ,Clothing,Cap,6.0,51029.14,15.0,260248.61,38585.33,Credit Card,Anitha Rani
+ORD1179,29/07/2025,Brenda Williams,South,Groceries,Cooking Oil,8.0,297.82,15.0,2025.18,238.94,Net Banking,Sneha Reddy
+ORD1099,22-06-2025,Patrick Scott,West,Electronics,Tablet,2.0,1480.48,0.0,2960.96,1253.04,Cash on Delivery,Karthik Raja
+ORD1338,10/04/2026,John Villegas,west,Furniture,Study Table,2.0,16824.18,20.0,26918.69,5539.37,UPI,Sneha Reddy
+ORD1074,12/04/2026,Brittany Moran,east,Furniture,Bookshelf,8.0,2836.38,10.0,20421.94,7219.7,Net Banking,Karthik Raja
+ORD1007,15/07/2025,Margaret Watson,NORTH,Groceries,Snacks Pack,8.0,15943.39,0.0,127547.12,53631.44,Net Banking,Ravi Teja
+ORD1396,26-02-2026,Vincent Davis,south,Furniture,Bookshelf,6.0,10585.23,0.0,63511.38,25624.5,Debit Card,Karthik Raja
+ORD1273,14-05-2025,Jennifer Young,north,Stationery,Pen Pack,7.0,33155.54,0.0,232088.78,95343.78,Credit Card,Priya Sharma
+ORD1279,2026-03-26,Patrick Chavez,north,Furniture,Sofa,5.0,22013.1,15.0,93555.68,19691.03,UPI,Ravi Teja
+ORD1154,22/05/2025,Walter Martinez,East,Electronics,Headphones,5.0,51165.85,0.0,255829.25,69344.95,Debit Card,Mohammed Faiz
+ORD1378,25/08/2025,Vanessa Pena,East,Electronics,Tablet,4.0,50828.52,20.0,162651.26,37362.5,Debit Card,Lakshmi Narayanan
+ORD1191,24-09-2025,Tyler Jensen,south,Electronics,Headphones,5.0,19631.54,5.0,93249.82,29355.77,Debit Card,Sneha Reddy
+ORD1546,22/08/2025,Steven Aguilar,NORTH,Stationery,Pen Pack,3.0,11374.37,0.0,34123.11,6864.36,UPI,Arun Kumar
+ORD1374,2026-01-31,Scott Diaz,South,Stationery,Desk Organizer,5.0,38197.54,15.0,162339.55,39297.25,Credit Card,Priya Sharma
+ORD1429,19-05-2026,Mr. Dennis Maxwell,north,Groceries,Beverages,9.0,16548.58,10.0,134043.5,32331.62,Credit Card,Karthik Raja
+ORD1050,2026-02-16,Rachel Christensen,east,Furniture,Bookshelf,4.0,45800.92,15.0,155723.13,21579.37,Net Banking,Arun Kumar
+ORD1038,26-06-2026,Bridget Daniels,East,Furniture,Bookshelf,2.0,49351.9,0.0,98703.8,21233.54,UPI,Karthik Raja
+ORD1208,2025-09-18,Willie Romero,south,Clothing,Jacket,5.0,23324.13,10.0,104958.59,13977.09,UPI,Lakshmi Narayanan
+ORD1005,08/07/2026,Scott Roberts,West,Electronics,Tablet,4.0,27378.34,10.0,98562.02,26622.9,Debit Card,Anitha Rani
+ORD1075,16-02-2026,Stephen Ponce,east,Clothing,Jacket,5.0,22430.58,0.0,112152.9,42033.9,Credit Card,Ravi Teja
+ORD1248,17-07-2026,Robin Lee,West ,Groceries,Beverages,1.0,44538.38,0.0,44538.38,19659.53,Net Banking,Lakshmi Narayanan
+ORD1047,06-10-2025,Darrell Gonzalez,NORTH,Furniture,Bookshelf,5.0,29280.06,0.0,146400.3,55267.55,Net Banking,Sneha Reddy
+ORD1302,2025-10-07,Victor Gordon,south,Furniture,Bed Frame,8.0,46195.8,5.0,351088.08,71033.36,Credit Card,Sneha Reddy
+ORD1070,26/11/2025,Melissa Mcdowell,north,Groceries,Rice Bag,4.0,39259.34,15.0,133481.76,35732.56,Cash on Delivery,Vignesh S
+ORD1359,04-05-2026,Alexis Smith,South,Stationery,Art Kit,7.0,49900.08,5.0,331835.53,57202.29,Credit Card,Karthik Raja
+ORD1225,04/06/2026,Robert Sullivan,NORTH,Groceries,Snacks Pack,6.0,45294.89,5.0,258180.87,100852.89,Net Banking,Divya Menon
+ORD1286,2026-03-26,Spencer Murphy,north,Stationery,Backpack,9.0,13656.85,10.0,110620.49,27341.87,Debit Card,Priya Sharma
+ORD1011,2025-08-12,Kelly Golden,South,Furniture,Bed Frame,2.0,27229.06,0.0,54458.12,14047.02,Cash on Delivery,Vignesh S
+ORD1387,11-05-2025,Suzanne Rios,West,Furniture,Sofa,5.0,34039.7,0.0,170198.5,37421.55,Cash on Delivery,Sneha Reddy
+ORD1150,13-11-2025,Corey Davis,North,Clothing,Jeans,1.0,1843.21,0.0,1843.21,510.28,Credit Card,Arun Kumar
+ORD1391,05/01/2026,Bryan Patrick,NORTH,Stationery,Art Kit,8.0,38596.84,5.0,293335.98,91482.78,Credit Card,Anitha Rani
+ORD1115,2025-08-06,Casey Ward,east,Furniture,Office Chair,7.0,49604.44,5.0,329869.53,129036.31,Debit Card,Sneha Reddy
+ORD1281,22/09/2025,Melissa Bruce,west,Groceries,Snacks Pack,7.0,35872.81,0.0,251109.67,86489.9,UPI,Vignesh S
+ORD1253,27/07/2025,Jonathan Flores,West ,Groceries,Cooking Oil,9.0,39113.24,5.0,334418.2,62324.17,Cash on Delivery,Anitha Rani
+ORD1195,2026-06-29,Jasmine King,North,Furniture,Office Chair,8.0,34446.48,0.0,275571.84,117024.24,Cash on Delivery,Priya Sharma
+ORD1565,2025-08-20,Laurie Richardson,East,Groceries,Snacks Pack,8.0,43092.54,20.0,275792.26,21640.74,Net Banking,Divya Menon
+ORD1065,18-09-2025,Kristi Mueller,South,Clothing,Shoes,8.0,25728.7,0.0,205829.6,41510.64,Net Banking,Priya Sharma
+ORD1594,05/02/2026,Danielle Brown,South,Electronics,Smartphone,4.0,3412.32,20.0,10919.42,2932.58,UPI,Arun Kumar
+ORD1397,21/05/2026,Albert Ball,west,Electronics,Headphones,7.0,14138.06,20.0,79173.14,17349.42,Cash on Delivery,Arun Kumar
+ORD1219,2025-12-27,Brian Foster,South,Electronics,Tablet,7.0,10169.47,20.0,56949.03,14953.93,UPI,Arun Kumar
+ORD1357,05/10/2025,Sarah Brown,West,Furniture,Sofa,8.0,11840.47,0.0,94723.76,21288.48,UPI,Sneha Reddy
+ORD1069,11/12/2025,Jodi Ferguson,North,Groceries,Snacks Pack,3.0,22977.54,5.0,65485.99,22126.03,Net Banking,Sneha Reddy
+ORD1093,03-05-2025,Adrian Quinn,West,Electronics,Smartphone,6.0,10608.99,15.0,54105.85,4203.07,Credit Card,Karthik Raja
+ORD1068,2026-06-09,Lonnie Wagner,North,Clothing,T-Shirt,6.0,12841.39,5.0,73195.92,23228.52,Cash on Delivery,Anitha Rani
+ORD1021,14-08-2025,Seth Miller,south,Furniture,Bed Frame,6.0,8191.15,10.0,44232.21,5969.55,Credit Card,Karthik Raja
+ORD1077,14-07-2026,Candice Reynolds,north,Groceries,Cooking Oil,9.0,10703.53,0.0,96331.77,39142.08,Net Banking,Divya Menon
+ORD1438,12/05/2025,Harold Orr,NORTH,Clothing,T-Shirt,9.0,40441.25,20.0,291177.0,44234.64,Net Banking,Vignesh S
+ORD1425,2025-10-23,Brittany Williams,South,Furniture,Study Table,9.0,37382.5,0.0,336442.5,84307.5,UPI,Divya Menon
+ORD1236,14/10/2025,David Hardy,North,Groceries,Cooking Oil,5.0,13771.45,10.0,61971.53,9784.23,UPI,Sneha Reddy
+ORD1562,05-07-2025,Nathan Bennett,South,Electronics,Smartphone,1.0,50037.94,5.0,47536.04,10554.37,Credit Card,Ravi Teja
+ORD1314,29/05/2026,Daniel Baker,West ,Furniture,Sofa,5.0,380.02,20.0,1520.08,207.43,UPI,Anitha Rani
+ORD1125,22/05/2025,Michael Schwartz,west,Electronics,Laptop,3.0,19817.84,0.0,59453.52,25390.92,Debit Card,Arun Kumar
+ORD1228,29-01-2026,Jonathan Thomas,South,Clothing,Shoes,8.0,6412.12,10.0,46167.26,17224.86,Debit Card,Anitha Rani
+ORD1409,2026-03-07,Evelyn Obrien,East,Groceries,Cooking Oil,3.0,23727.74,15.0,60505.74,14212.2,Credit Card,Divya Menon
+ORD1042,2025-08-03,Victoria Farrell,south,Electronics,Smartphone,2.0,4760.76,0.0,9521.52,4190.44,UPI,Vignesh S
+ORD1004,2026-02-01,Laura Sanders,west,Stationery,Pen Pack,2.0,32050.77,15.0,54486.31,16219.75,Credit Card,Lakshmi Narayanan
+ORD1453,22-09-2025,John Stewart,NORTH,Groceries,Beverages,8.0,44344.43,0.0,354755.44,82922.48,Debit Card,Mohammed Faiz
+ORD1064,2025-07-11,Neil Hawkins,West,Groceries,Rice Bag,8.0,14892.19,15.0,101266.89,32777.13,Net Banking,Mohammed Faiz
+ORD1517,22/05/2026,Jamie Chavez,West,Stationery,Pen Pack,2.0,22199.26,15.0,37738.74,11486.08,UPI,Priya Sharma
+ORD1109,14/02/2026,Sherry Price,North,Furniture,Office Chair,6.0,28269.89,0.0,169619.34,57284.1,Credit Card,Lakshmi Narayanan
+ORD1255,24/02/2026,Caroline Glover,South,Clothing,Jeans,4.0,17918.8,0.0,71675.2,23448.4,Net Banking,Arun Kumar
+ORD1491,08-12-2025,Charles Booker,East,Clothing,Jeans,1.0,22771.01,0.0,22771.01,8307.36,Net Banking,Arun Kumar
+ORD1205,18-06-2025,Elizabeth Bradley,East,Groceries,Beverages,7.0,42828.42,5.0,284808.99,49097.92,Net Banking,Karthik Raja
+ORD1311,13-06-2025,Angela French,east,Stationery,Notebook Set,3.0,37885.92,0.0,113657.76,47216.28,Credit Card,Arun Kumar
+ORD1147,20-08-2025,Elizabeth Grant,west,Furniture,Sofa,6.0,33127.52,,188826.86,34407.8,Cash on Delivery,Anitha Rani
+ORD1006,2025-06-28,Eric Cabrera,West ,Clothing,Jacket,4.0,43721.71,15.0,148653.81,18370.57,Net Banking,Mohammed Faiz
+ORD1469,22-05-2026,Cody Decker,West,Electronics,Laptop,3.0,38068.94,5.0,108496.48,20015.2,Credit Card,Sneha Reddy
+ORD1290,06-01-2026,Daniel Dean,East,Groceries,Cooking Oil,5.0,9825.18,0.0,49125.9,13759.85,Cash on Delivery,Arun Kumar
+ORD1385,2026-01-18,Christy Estrada,south,Electronics,Tablet,4.0,194.31,0.0,777.24,338.52,Debit Card,Karthik Raja
+ORD1443,17-09-2025,Caleb Olson,east,Stationery,Backpack,4.0,16120.75,10.0,58034.7,22153.06,Credit Card,Vignesh S
+ORD1542,2025-07-04,Ashley Garcia,West ,Electronics,Smartphone,5.0,43873.77,20.0,175495.08,28931.88,UPI,Divya Menon
+ORD1518,2025-11-17,Eileen Myers,West ,Groceries,Snacks Pack,9.0,46951.76,15.0,359180.96,74783.21,UPI,Divya Menon
+ORD1582,06/01/2026,Dawn Graham,south,Furniture,Study Table,3.0,47829.89,0.0,143489.67,42393.66,UPI,Divya Menon
+ORD1259,2025-08-22,Laura Ward PhD,West,Furniture,Sofa,2.0,387.16,20.0,619.46,87.12,Cash on Delivery,Lakshmi Narayanan
+ORD1282,11-03-2026,Juan Graham,North,Furniture,Sofa,5.0,19044.68,5.0,90462.23,37258.18,Net Banking,Ravi Teja
+ORD1122,26/11/2025,Pamela Jensen,east,Electronics,Smartwatch,10.0,25146.98,20.0,201175.84,23446.94,Net Banking,Lakshmi Narayanan
+ORD1078,13/12/2025,Craig Flores,east,Clothing,Jacket,10.0,11237.48,0.0,112374.8,29508.0,Cash on Delivery,Mohammed Faiz
+ORD1572,2025-05-24,Darrell Martinez,South,Stationery,Backpack,2.0,12344.68,15.0,20985.96,3680.04,Net Banking,Vignesh S
+ORD1320,2025-06-20,Stephen Young,west,Clothing,T-Shirt,4.0,29263.06,0.0,117052.24,31923.12,Cash on Delivery,Divya Menon
+ORD1567,19-06-2025,Kimberly Nelson,east,Stationery,Notebook Set,8.0,40799.67,0.0,326397.36,76711.04,Net Banking,Anitha Rani
+ORD1151,25-09-2025,David Green,north,Electronics,Tablet,6.0,11082.27,20.0,53194.9,7748.26,Cash on Delivery,Priya Sharma
+ORD1375,24-11-2025,Patricia Clark,West,Stationery,Notebook Set,1.0,22409.19,10.0,20168.27,6025.98,Debit Card,Sneha Reddy
+ORD1299,03-02-2026,Brett Davis,south,Furniture,Office Chair,3.0,19776.74,5.0,56363.71,22359.49,UPI,Ravi Teja
+ORD1563,30/06/2026,Trevor Wagner,NORTH,Furniture,Bookshelf,5.0,27824.51,0.0,139122.55,49365.15,UPI,Mohammed Faiz
+ORD1163,2025-11-16,Amanda Casey,NORTH,Clothing,Jeans,8.0,24218.07,20.0,154995.65,35977.73,Net Banking,Anitha Rani
+ORD1492,09/04/2026,Madeline Lamb,east,Furniture,Bookshelf,2.0,29331.11,0.0,58662.22,25879.08,Net Banking,Sneha Reddy
+ORD1325,2025-06-09,William Norton,West ,Electronics,Smartphone,7.0,49983.15,0.0,349882.05,103112.87,Credit Card,Sneha Reddy
+ORD1265,12/02/2026,Aaron Kelly,North,Groceries,Spices Set,9.0,40032.28,5.0,342275.99,109031.36,Debit Card,Sneha Reddy
+ORD1526,13/12/2025,Jean Howard,west,Groceries,Cooking Oil,8.0,36248.01,10.0,260985.67,52210.47,Debit Card,Divya Menon
+ORD1477,15-08-2025,Amanda Davis,east,Furniture,Sofa,8.0,33383.33,0.0,267066.64,59487.28,Credit Card,Divya Menon
+ORD1551,08/09/2025,Toni Simpson,East,Stationery,Pen Pack,8.0,17605.49,5.0,133801.72,23307.56,Debit Card,Anitha Rani
+ORD1301,2025-05-04,Douglas Baldwin,west,Furniture,Study Table,10.0,31045.28,0.0,310452.8,90853.9,Cash on Delivery,Ravi Teja
+ORD1278,2026-04-12,Abigail Richard,South,Groceries,Snacks Pack,7.0,33200.01,5.0,220780.07,36048.67,Cash on Delivery,Lakshmi Narayanan
+ORD1143,28-12-2025,Amber Oconnor,west,Electronics,Headphones,1.0,54674.27,15.0,46473.13,5700.15,Credit Card,Vignesh S
+ORD1432,15/07/2025,Anthony Grant,east,Clothing,T-Shirt,5.0,26974.56,0.0,134872.8,28627.05,Cash on Delivery,Lakshmi Narayanan
+ORD1436,29/06/2026,Jenna West,west,Furniture,Bookshelf,10.0,48525.55,5.0,460992.72,156668.62,Debit Card,Divya Menon
+ORD1199,2025-05-30,Paul Wright,NORTH,Furniture,Sofa,7.0,30251.97,0.0,211763.79,61172.93,Credit Card,Vignesh S
+ORD1041,07-04-2026,Peggy Rivera,south,Stationery,Art Kit,8.0,38717.85,5.0,294255.66,98227.34,Debit Card,Priya Sharma
+ORD1424,15/07/2025,Heidi Elliott,east,Electronics,Smartwatch,10.0,50658.39,0.0,506583.9,187755.4,Credit Card,Priya Sharma
+ORD1548,2026-05-30,Tina Gonzales,East,Stationery,Backpack,,,,42638.36,18237.1,,Divya Menon
+ORD1488,2026-05-11,Joseph Rosario,North,Stationery,Desk Organizer,4.0,50414.75,15.0,171410.15,22585.27,Credit Card,Arun Kumar
+ORD1364,2026-06-01,Sara Gonzalez,NORTH,Furniture,Sofa,3.0,54716.05,0.0,164148.15,45749.97,Credit Card,Ravi Teja
+ORD1231,20-06-2025,Vanessa Webb,south,Stationery,Backpack,9.0,7836.87,0.0,70531.83,17816.94,UPI,Sneha Reddy
+ORD1245,13/05/2025,Angela Quinn,east,Groceries,Cooking Oil,6.0,39396.74,20.0,189104.35,1109.77,Debit Card,Arun Kumar
+ORD1313,2025-10-22,Steve Miller,West,Clothing,T-Shirt,1.0,28377.01,5.0,26958.16,5032.49,Credit Card,Ravi Teja
+ORD1167,2025-10-16,Kyle Smith,east,Furniture,Office Chair,2.0,15552.12,5.0,29549.03,8834.25,Cash on Delivery,Divya Menon
+ORD1332,15/03/2026,Patricia Graves,South,Stationery,Art Kit,8.0,53218.99,15.0,361889.13,37773.61,Debit Card,Mohammed Faiz
+ORD1487,07-11-2025,Dr. Susan Briggs,east,Electronics,Laptop,2.0,37605.79,20.0,60169.26,7544.38,Cash on Delivery,Vignesh S
+ORD1459,2025-05-02,Glenda Taylor,West,Electronics,Laptop,6.0,12128.82,5.0,69134.27,17661.23,Net Banking,Mohammed Faiz
+ORD1263,10/05/2025,Luis Reynolds,South,Electronics,Headphones,6.0,53296.9,10.0,287803.26,44917.08,Cash on Delivery,Arun Kumar
+ORD1029,10-04-2026,Rebecca Long,north,Furniture,Bed Frame,9.0,7334.46,0.0,66010.14,16513.11,Debit Card,Ravi Teja
+ORD1238,2025-05-12,Autumn Greene,West,Clothing,Shoes,10.0,41359.68,0.0,413596.8,155973.4,Cash on Delivery,Mohammed Faiz
+ORD1250,14-04-2026,Ana Bell,west,Clothing,T-Shirt,5.0,19213.31,0.0,96066.55,40338.8,Net Banking,Priya Sharma
+ORD1162,22-06-2026,Maria Hubbard,NORTH,Stationery,Desk Organizer,10.0,35599.55,0.0,355995.5,108437.9,Cash on Delivery,Mohammed Faiz
+ORD1149,2026-06-06,Daniel Escobar DVM,north,Stationery,Notebook Set,10.0,50106.82,0.0,501068.2,221357.7,Debit Card,Ravi Teja
+ORD1226,2026-05-27,Christopher Smith,south,Electronics,Smartphone,8.0,30502.57,0.0,244020.56,83029.76,Cash on Delivery,Vignesh S
+ORD1353,01/10/2025,Debra Bennett,west,Electronics,Headphones,9.0,53759.56,5.0,459644.24,125882.03,Debit Card,Karthik Raja
+ORD1528,2025-12-17,James Morales,West ,Clothing,Cap,5.0,37305.34,0.0,186526.7,51246.35,Cash on Delivery,Divya Menon
+ORD1094,28/12/2025,John Michael,north,Groceries,Snacks Pack,6.0,24417.57,0.0,146505.42,65822.28,Net Banking,Vignesh S
+ORD1551,08/09/2025,Toni Simpson,East,Stationery,Pen Pack,8.0,17605.49,5.0,133801.72,23307.56,Debit Card,Anitha Rani
+ORD1221,03-03-2026,Drew Parker,south,Electronics,Laptop,3.0,17574.89,0.0,52724.67,11343.96,Debit Card,Lakshmi Narayanan
+ORD1085,2026-03-06,Anthony Watts,North,Stationery,Desk Organizer,4.0,21436.29,0.0,85745.16,21640.2,Debit Card,Karthik Raja
+ORD1388,07/10/2025,Rachel Hart,South,Electronics,Headphones,7.0,23788.54,10.0,149867.8,24527.27,Cash on Delivery,Lakshmi Narayanan
+ORD1187,09/10/2025,Cheryl Diaz,east,Groceries,Spices Set,8.0,36641.73,20.0,234507.07,39150.83,Credit Card,Ravi Teja
+ORD1089,16/06/2026,Carl Rose,South,Furniture,Office Chair,5.0,40691.24,10.0,183110.58,67779.78,Net Banking,Divya Menon
+ORD1468,19-05-2026,Alan Kent MD,East,Groceries,Rice Bag,9.0,14618.95,0.0,131570.55,38564.1,Net Banking,Karthik Raja
+ORD1034,30/06/2025,Gregory Diaz,North,Stationery,Art Kit,2.0,48595.05,0.0,97190.1,37697.74,Credit Card,Mohammed Faiz
+ORD1217,25-07-2025,Garrett Gregory,East,Clothing,Jeans,3.0,20894.38,0.0,62683.14,27408.24,Cash on Delivery,Anitha Rani
+ORD1072,2026-05-07,Bryan Ramos,East,Clothing,Jeans,4.0,53411.47,5.0,202963.59,58167.07,Cash on Delivery,Arun Kumar
+ORD1305,23-12-2025,Scott Davis,south,Groceries,Beverages,2.0,41138.9,0.0,82277.8,16862.5,Credit Card,Anitha Rani
+ORD1220,2025-12-28,Anna Martin,south,Clothing,Jacket,1.0,49666.09,0.0,49666.09,11954.41,Debit Card,Anitha Rani
+ORD1447,29/05/2026,Jermaine Davis,West,Groceries,Beverages,2.0,37533.33,0.0,75066.66,26386.48,Net Banking,Priya Sharma
+ORD1529,02-01-2026,Sheryl Oconnell,NORTH,Clothing,T-Shirt,8.0,26222.76,15.0,178314.77,23035.09,Cash on Delivery,Sneha Reddy
+ORD1395,29-07-2025,Alan Smith,NORTH,Clothing,Shoes,1.0,30338.19,15.0,25787.46,5931.69,Cash on Delivery,Arun Kumar
+ORD1394,24-11-2025,Brian Newman,West,Stationery,Notebook Set,2.0,27407.33,20.0,43851.73,3380.53,Credit Card,Divya Menon
+ORD1110,2025-09-18,Mrs. Misty Day,south,Stationery,Backpack,4.0,2204.38,0.0,8817.52,3656.24,Credit Card,Lakshmi Narayanan
+ORD1367,2025-06-26,Anthony Mcdonald Jr.,North,Stationery,Desk Organizer,4.0,31680.56,15.0,107713.9,34694.38,Net Banking,Priya Sharma
+ORD1412,20/01/2026,Rhonda Campbell,South,Stationery,Backpack,1.0,31969.06,0.0,31969.06,6654.72,UPI,Karthik Raja
+ORD1012,2026-03-19,William Wilson,east,Groceries,Rice Bag,3.0,24787.93,10.0,66927.41,20862.02,Debit Card,Karthik Raja
+ORD1343,2025-07-28,Jenna Farmer,West,Clothing,Shoes,6.0,53384.95,15.0,272263.24,61798.18,Net Banking,Ravi Teja
+ORD1198,2025-09-19,Ivan Casey,east,Electronics,Laptop,7.0,31706.37,5.0,210847.36,64004.86,Debit Card,Lakshmi Narayanan
+ORD1213,09-10-2025,Joann Green,NORTH,Furniture,Bookshelf,6.0,31845.95,0.0,191075.7,66757.5,UPI,Arun Kumar
+ORD1574,08/04/2026,Shannon Anderson,west,Stationery,Desk Organizer,1.0,36814.11,0.0,36814.11,10999.47,UPI,Ravi Teja
+ORD1234,02-08-2025,Ryan Calderon,west,Stationery,Pen Pack,10.0,17046.23,0.0,170462.3,73908.4,Cash on Delivery,Arun Kumar
+ORD1578,2025-07-15,Thomas Gross,west,Electronics,Laptop,1.0,44177.3,15.0,37550.71,11426.14,Net Banking,Divya Menon
+ORD1420,17-08-2025,Rebecca Stevens,West ,Electronics,Laptop,2.0,51890.69,5.0,98592.31,20972.11,UPI,Divya Menon
+ORD1431,02-07-2026,Andrew Harris,East,Groceries,Snacks Pack,7.0,22432.32,0.0,157026.24,61697.72,Debit Card,Vignesh S
+ORD1510,2025-08-04,Nancy Moore,east,Furniture,Bed Frame,10.0,47881.35,20.0,383050.8,74668.6,Debit Card,Arun Kumar
+ORD1216,25-07-2025,Kyle Pearson,NORTH,Furniture,Bookshelf,5.0,23513.36,5.0,111688.46,24475.96,Net Banking,Arun Kumar
+ORD1096,05-05-2026,Jonathon Watts,West,Furniture,Bookshelf,9.0,50584.93,0.0,455264.37,168071.22,Credit Card,Vignesh S
+ORD1462,26-06-2025,Randy Dawson,south,Stationery,Desk Organizer,1.0,12380.83,0.0,12380.83,5483.55,Cash on Delivery,Sneha Reddy
+ORD1297,12-06-2025,Brian Johnson,NORTH,Groceries,Spices Set,1.0,37260.85,0.0,37260.85,12777.21,Cash on Delivery,Divya Menon
+ORD1063,09-11-2025,Aaron Lloyd,West ,Stationery,Pen Pack,6.0,14078.62,15.0,71800.96,10709.2,UPI,Arun Kumar
+ORD1222,27/06/2026,Keith Howard,West,Groceries,Rice Bag,8.0,17916.92,0.0,143335.36,50524.0,Cash on Delivery,Ravi Teja
+ORD1452,2025-10-27,Devin Franco,east,Clothing,Jeans,3.0,53206.11,15.0,135675.58,18262.0,Cash on Delivery,Sneha Reddy
+ORD1095,11/06/2025,Jessica Simpson,north,Electronics,Tablet,4.0,21000.11,20.0,67200.35,3746.99,Credit Card,Anitha Rani
+ORD1013,2025-10-30,Brittany Burns,South,Groceries,Snacks Pack,7.0,52681.56,0.0,368770.92,158296.32,UPI,Arun Kumar
+ORD1327,12/06/2025,James Johnson,north,Stationery,Desk Organizer,6.0,39739.58,0.0,238437.48,58623.12,Net Banking,Mohammed Faiz
+ORD1435,30/06/2026,Justin Davidson,NORTH,Electronics,Smartphone,1.0,20754.23,0.0,20754.23,7317.58,Net Banking,Ravi Teja
+ORD1017,2025-11-24,Amy Miles,west,Furniture,Office Chair,6.0,33099.89,0.0,198599.34,89358.12,Credit Card,Sneha Reddy
+ORD1516,2026-07-02,Jennifer Bowers,South,Electronics,Smartwatch,4.0,46777.47,0.0,187109.88,63663.4,Net Banking,Sneha Reddy
+ORD1246,09/04/2026,Amy Gordon,North,Clothing,Cap,3.0,52688.68,0.0,158066.04,61278.87,Net Banking,Priya Sharma
+ORD1599,03/01/2026,Robert Kelley,North,Electronics,Smartwatch,6.0,21590.84,0.0,129545.04,43845.96,UPI,Ravi Teja
+ORD1549,29-01-2026,Andrew Galvan,west,Furniture,Study Table,4.0,25477.29,0.0,101909.16,37691.6,Net Banking,Anitha Rani
+ORD1207,2025-08-13,Stephen Lane,West,Stationery,Art Kit,4.0,20810.73,15.0,70756.48,17143.88,Net Banking,Arun Kumar
+ORD1090,10-08-2025,Christopher Williams,West,Furniture,Sofa,4.0,14686.45,0.0,58745.8,24834.68,Debit Card,Ravi Teja
+ORD1307,2026-04-02,April Henry,south,Furniture,Office Chair,3.0,41147.54,0.0,123442.62,31649.49,Net Banking,Ravi Teja
+ORD1341,24/12/2025,Kayla Fowler,south,Groceries,Spices Set,5.0,51131.97,10.0,230093.87,85241.77,Net Banking,Lakshmi Narayanan
+ORD1380,13-01-2026,Rachel Williams,West,Stationery,Pen Pack,6.0,13239.52,0.0,79437.12,32719.02,UPI,Arun Kumar
+ORD1417,2025-09-28,Juan Salinas,NORTH,Groceries,Snacks Pack,3.0,14481.26,0.0,43443.78,10002.27,Cash on Delivery,Karthik Raja
+ORD1344,2025-06-19,Mrs. Amy Hill,North,Clothing,Jacket,9.0,1415.5,0.0,12739.5,3737.61,UPI,Arun Kumar
+ORD1471,27/04/2025,Jill Robertson,south,Furniture,Office Chair,9.0,31053.37,10.0,251532.3,70645.17,Credit Card,Divya Menon
+ORD1550,14/05/2026,Steven Cabrera,West,Stationery,Backpack,2.0,5975.93,0.0,11951.86,3514.62,Credit Card,Karthik Raja
+ORD1506,10/08/2025,Katherine Mitchell,East,Furniture,Sofa,5.0,47850.87,0.0,239254.35,101706.65,UPI,Karthik Raja
+ORD1595,2025-10-03,Dakota Collins,NORTH,Groceries,Snacks Pack,2.0,40378.05,15.0,68642.68,5916.34,Debit Card,Mohammed Faiz
+ORD1039,07/05/2025,Veronica Boyer,NORTH,Furniture,Sofa,4.0,41105.51,0.0,164422.04,57619.36,UPI,Ravi Teja
+ORD1086,2025-11-02,Todd Walters,west,Groceries,Snacks Pack,6.0,35504.97,0.0,213029.82,70549.92,UPI,Arun Kumar
+ORD1181,20-03-2026,Dr. Erin Lopez DVM,East,Electronics,Laptop,10.0,49833.46,20.0,398667.68,7149.48,Debit Card,Arun Kumar
+ORD1501,2025-12-26,Lisa Hudson,West ,Clothing,Cap,1.0,46534.05,0.0,46534.05,10413.3,Net Banking,Karthik Raja
+ORD1575,2025-08-27,Michael Alvarado,South,Electronics,Tablet,2.0,47785.59,0.0,95571.18,41730.74,Debit Card,Arun Kumar
+ORD1145,17-05-2025,Bethany Kennedy,east,Electronics,Headphones,5.0,39185.88,0.0,195929.4,57022.0,Debit Card,Karthik Raja
+ORD1158,09-05-2025,Stephanie Kennedy,south,Electronics,Smartwatch,3.0,53198.52,10.0,143636.0,42006.11,Debit Card,Ravi Teja
+ORD1172,19-02-2026,Cristina Johnson,South,Groceries,Beverages,2.0,2242.28,10.0,4036.1,1325.32,Debit Card,Sneha Reddy
+ORD1521,08/01/2026,Anita Mora,South,Stationery,Art Kit,8.0,30968.8,15.0,210587.84,50383.2,Debit Card,Priya Sharma
+ORD1522,17/09/2025,Sara Benjamin,North,Clothing,Shoes,3.0,50083.7,10.0,135225.99,47507.07,UPI,Divya Menon
+ORD1408,2026-01-05,Antonio Dickson,west,Furniture,Sofa,1.0,18119.72,0.0,18119.72,5251.17,Credit Card,Divya Menon
+ORD1512,2026-05-12,Kelly Rodgers,south,Groceries,Cooking Oil,2.0,44399.38,15.0,75478.95,19584.15,Net Banking,Priya Sharma
+ORD1200,2025-05-24,Juan Nguyen,NORTH,Electronics,Laptop,2.0,54267.66,,86828.26,24742.28,Cash on Delivery,Arun Kumar
+ORD1426,17-07-2026,Brian Chen,East,Clothing,T-Shirt,1.0,43568.65,5.0,41390.22,17016.51,Credit Card,Lakshmi Narayanan
+ORD1381,16/03/2026,Kimberly Williams,NORTH,Clothing,Shoes,6.0,45791.83,20.0,219800.78,39285.14,Net Banking,Vignesh S
+ORD1292,12/06/2025,Haley Thomas,NORTH,Furniture,Office Chair,7.0,2343.92,0.0,16407.44,5616.66,Cash on Delivery,Arun Kumar
+ORD1348,2026-04-20,Daniel Anderson,east,Electronics,Smartwatch,7.0,33596.8,20.0,188142.08,38935.12,Credit Card,Priya Sharma
+ORD1071,2026-06-22,Justin Harding,south,Stationery,Notebook Set,6.0,50909.04,20.0,244363.39,55351.75,Credit Card,Arun Kumar
+ORD1533,13/06/2025,Melissa Hoover,NORTH,Clothing,Cap,9.0,19659.1,15.0,150392.11,19532.38,Cash on Delivery,Arun Kumar
+ORD1564,2025-08-05,Carlos Mccarthy,west,Clothing,T-Shirt,6.0,49289.36,0.0,295736.16,70394.34,Credit Card,Mohammed Faiz
+ORD1032,18/05/2025,Christian Garcia,NORTH,Stationery,Pen Pack,9.0,8478.23,10.0,68673.66,26349.63,Debit Card,Arun Kumar
+ORD1544,22/04/2026,Adam Townsend,west,Furniture,Bed Frame,4.0,6068.08,15.0,20631.47,4506.67,Cash on Delivery,Mohammed Faiz
+ORD1598,30-09-2025,Stephen Thomas,East,Clothing,Jeans,2.0,25565.56,0.0,51131.12,20696.3,UPI,Sneha Reddy
+ORD1106,2025-12-08,Dennis Davis,east,Furniture,Study Table,5.0,48646.6,10.0,218909.7,73684.4,Net Banking,Divya Menon
+ORD1489,19-06-2026,Jay Chen,NORTH,Furniture,Sofa,1.0,10012.66,0.0,10012.66,3399.95,Net Banking,Karthik Raja
+ORD1351,06/02/2026,Rose Mcdonald,east,Furniture,Study Table,3.0,29192.1,20.0,70061.04,19926.51,Net Banking,Mohammed Faiz
+ORD1541,2026-07-17,Jennifer Martinez,east,Groceries,Cooking Oil,4.0,33343.9,10.0,120038.04,19834.32,Cash on Delivery,Karthik Raja
+ORD1537,16-07-2026,Amanda Jenkins,South,Electronics,Smartphone,1.0,9671.22,0.0,9671.22,3711.01,Credit Card,Arun Kumar
+ORD1133,2025-08-07,Katelyn Johnson,West ,Stationery,Pen Pack,6.0,18295.96,0.0,109775.76,37261.14,Credit Card,Karthik Raja
+ORD1060,22-06-2025,Heather Ellis,west,Stationery,Pen Pack,8.0,14619.04,5.0,111104.7,23457.74,Debit Card,Priya Sharma
+ORD1530,30/11/2025,Marcus Ferrell,NORTH,Furniture,Sofa,2.0,52691.1,0.0,105382.2,33128.4,UPI,Sneha Reddy
+ORD1026,2025-08-21,Jason Wood,West,Clothing,T-Shirt,2.0,50051.28,20.0,80082.05,7220.07,UPI,Vignesh S
+ORD1100,07-07-2025,Ryan Harrell,south,Groceries,Beverages,3.0,51056.25,0.0,153168.75,68592.6,UPI,Lakshmi Narayanan
+ORD1363,31-05-2026,Rachael Barnett,East,Furniture,Bed Frame,1.0,48574.76,0.0,48574.76,11520.15,Credit Card,Anitha Rani
+ORD1309,28/09/2025,Debbie Acevedo,South,Clothing,Jacket,4.0,20363.64,10.0,73309.1,9780.38,Credit Card,Arun Kumar
+ORD1252,27/04/2026,Jonathan Gillespie,West ,Clothing,Jacket,4.0,40515.81,15.0,137753.75,26484.59,Debit Card,Divya Menon
+ORD1481,03/12/2025,Diana Martinez,North,Stationery,Pen Pack,10.0,28240.14,0.0,282401.4,91087.9,Credit Card,Arun Kumar
+ORD1441,29/06/2025,Teresa Rhodes,North,Groceries,Snacks Pack,9.0,49027.35,15.0,375059.23,65406.4,Net Banking,Anitha Rani
+ORD1476,2026-07-04,Clarence Garcia,West,Stationery,Desk Organizer,8.0,41928.74,10.0,301886.93,56647.65,UPI,Vignesh S
+ORD1022,13-11-2025,Sophia Fuentes,East,Stationery,Backpack,3.0,19659.93,0.0,58979.79,18687.87,UPI,Lakshmi Narayanan
+ORD1062,2025-12-06,Kelly Smith,West ,Groceries,Beverages,2.0,26423.71,15.0,44920.31,12058.21,UPI,Priya Sharma
+ORD1148,19/10/2025,Christopher Clark,South,Stationery,Notebook Set,1.0,24131.19,15.0,20511.51,5828.72,Cash on Delivery,Lakshmi Narayanan
+ORD1483,2025-06-30,Nicole Martin,North,Stationery,Backpack,8.0,21923.19,0.0,175385.52,54373.92,UPI,Mohammed Faiz
+ORD1556,15-06-2025,Janice Powell,north,Groceries,Beverages,6.0,20029.26,0.0,120175.56,40316.46,Credit Card,Karthik Raja
+ORD1257,2026-05-22,Lauren Khan,east,Groceries,Snacks Pack,2.0,28722.97,15.0,48829.05,6625.85,Net Banking,Sneha Reddy
+ORD1052,2026-04-20,Jennifer Morales,south,Clothing,Cap,4.0,38143.8,0.0,152575.2,51133.56,Cash on Delivery,Arun Kumar
+ORD1242,2025-08-08,Penny Ellis,north,Clothing,T-Shirt,8.0,27223.52,10.0,196009.34,34763.82,Credit Card,Vignesh S
+ORD1173,2025-09-24,Michael Gonzalez,East,Electronics,Tablet,8.0,29825.79,15.0,202815.37,43203.53,Debit Card,Sneha Reddy
+ORD1035,19-06-2025,Wendy Owens,west,Groceries,Spices Set,1.0,41835.62,0.0,41835.62,14190.14,Debit Card,Mohammed Faiz
+ORD1178,2026-02-18,Brianna Long,south,Clothing,Cap,3.0,42924.59,5.0,122335.08,40089.0,Cash on Delivery,Karthik Raja
+ORD1120,28-05-2025,Nicholas Harris,NORTH,Furniture,Sofa,3.0,31163.69,0.0,93491.07,32727.81,Cash on Delivery,Sneha Reddy
+ORD1275,2026-06-22,Curtis Franklin,West ,Furniture,Study Table,6.0,15258.31,0.0,91549.86,35095.38,Credit Card,Sneha Reddy
+ORD1044,13-12-2025,Allen Johnson,north,Electronics,Smartphone,7.0,49256.39,0.0,344794.73,74273.15,Net Banking,Priya Sharma
+ORD1300,31/03/2026,Francis Coleman,NORTH,Groceries,Beverages,4.0,38853.32,0.0,155413.28,49911.68,Net Banking,Karthik Raja
+ORD1076,2025-08-01,Jennifer Freeman,West,Furniture,Office Chair,4.0,27608.17,20.0,88346.14,13884.82,Net Banking,Anitha Rani
+ORD1368,2025-12-02,Mr. Scott Smith PhD,South,Electronics,Laptop,8.0,53386.75,10.0,384384.6,103733.16,Debit Card,Ravi Teja
+ORD1212,2025-07-19,Lauren Conrad,South,Stationery,Backpack,9.0,17756.46,10.0,143827.33,32387.98,UPI,Priya Sharma
+ORD1267,15-01-2026,Marcus Wells,East,Furniture,Study Table,7.0,26846.21,5.0,178527.3,39119.64,Debit Card,Priya Sharma
+ORD1311,13-06-2025,Angela French,east,Stationery,Notebook Set,3.0,37885.92,0.0,113657.76,47216.28,Credit Card,Arun Kumar
+ORD1444,2025-07-09,Charles Byrd,west,Groceries,Snacks Pack,5.0,17932.49,20.0,71729.96,9522.96,Net Banking,Ravi Teja
+ORD1503,2025-12-27,Julie Collins,East,Stationery,Pen Pack,1.0,3704.23,0.0,3704.23,1418.42,Net Banking,Mohammed Faiz
+ORD1495,14-06-2026,Danielle Meyer,south,Furniture,Bed Frame,8.0,33842.68,0.0,270741.44,75087.6,Cash on Delivery,Divya Menon
+ORD1033,2025-10-05,Shannon Mendez,East,Furniture,Study Table,3.0,26121.09,15.0,66608.78,21151.49,Debit Card,Mohammed Faiz
+ORD1009,25/02/2026,Ernest Richards,West,Stationery,Art Kit,10.0,43859.52,0.0,438595.2,105266.4,Credit Card,Arun Kumar
+ORD1160,01-05-2026,Valerie Wright,north,Clothing,Jacket,2.0,22159.69,5.0,42103.41,7846.29,Cash on Delivery,Arun Kumar
+ORD1285,20-08-2025,Patrick Duffy,south,Groceries,Spices Set,4.0,12615.92,5.0,47940.5,11665.9,Debit Card,Anitha Rani
+ORD1295,05/10/2025,Sally Vance,north,Electronics,Smartphone,2.0,2186.62,0.0,4373.24,1738.22,Cash on Delivery,Vignesh S
+ORD1277,11-09-2025,Anthony Preston,NORTH,Electronics,Tablet,4.0,13825.72,0.0,55302.88,22682.44,Net Banking,Arun Kumar
+ORD1558,2025-08-13,Drew Young,North,Furniture,Sofa,2.0,47728.11,10.0,85910.6,25323.32,Net Banking,Mohammed Faiz
+ORD1484,01/05/2026,Jasmine Fisher,north,Groceries,Cooking Oil,2.0,38990.92,15.0,66284.56,19356.36,Debit Card,Priya Sharma
+ORD1496,06/11/2025,Donna Torres,West ,Clothing,Jacket,1.0,5183.19,20.0,4146.55,1024.69,Debit Card,Ravi Teja
+ORD1182,26-03-2026,Matthew Gray,NORTH,Electronics,Smartphone,2.0,36129.23,0.0,72258.46,21529.4,UPI,Ravi Teja
+ORD1585,2026-01-23,David Rodriguez,east,Furniture,Bed Frame,3.0,12925.36,0.0,38776.08,10650.42,Credit Card,Sneha Reddy
+ORD1036,2025-11-28,Brian Cooper,west,Furniture,Bookshelf,8.0,28022.37,20.0,179343.17,29253.33,Net Banking,Mohammed Faiz
+ORD1156,2025-08-24,James Griffin,West ,Groceries,Rice Bag,9.0,31200.44,15.0,238683.37,23711.17,Net Banking,Ravi Teja
+ORD1002,11-05-2025,Benjamin Davis,West ,Stationery,Notebook Set,4.0,34739.83,10.0,125063.39,15712.51,Cash on Delivery,Arun Kumar
+ORD1508,2025-05-25,Jessica Brown,north,Electronics,Smartwatch,8.0,50781.18,0.0,406249.44,139564.08,UPI,Priya Sharma
+ORD1497,10-02-2026,Kristopher Blanchard,north,Electronics,Tablet,2.0,38266.17,0.0,76532.34,32948.28,Debit Card,Arun Kumar
+ORD1308,02-12-2025,Cathy Simpson,East,Stationery,Pen Pack,2.0,43186.24,20.0,69097.98,14891.72,Cash on Delivery,Ravi Teja
+ORD1289,04/03/2026,Jessica Hardy,south,Electronics,Headphones,2.0,12569.4,0.0,25138.8,6178.92,Net Banking,Vignesh S
+ORD1560,08-03-2026,Derrick Conley,North,Electronics,Smartphone,10.0,19007.78,20.0,152062.24,11241.84,Credit Card,Sneha Reddy
+ORD1414,2026-04-27,Amanda Whitaker,West ,Clothing,T-Shirt,9.0,25105.8,15.0,192059.37,36628.65,Cash on Delivery,Anitha Rani
+ORD1421,03-06-2025,Patricia Hall,west,Electronics,Smartphone,3.0,46282.9,0.0,138848.7,47763.87,Credit Card,Karthik Raja
+ORD1141,19-07-2025,Tyler Henson,South,Furniture,Study Table,1.0,50159.05,0.0,50159.05,22416.71,UPI,Vignesh S
+ORD1223,2025-10-29,Yesenia Cox,North,Groceries,Cooking Oil,3.0,50299.27,0.0,150897.81,50252.82,UPI,Divya Menon
+ORD1183,2025-10-10,Christopher Smith,West ,Groceries,Snacks Pack,3.0,11588.47,5.0,33027.14,7025.45,Debit Card,Priya Sharma
+ORD1576,2025-09-30,Matthew Lyons,NORTH,Stationery,Pen Pack,9.0,25512.81,0.0,229615.29,71182.8,Cash on Delivery,Arun Kumar
+ORD1511,2025-09-23,Michael Jensen,West,Furniture,Bed Frame,3.0,28150.03,0.0,84450.09,33518.58,Net Banking,Anitha Rani
+ORD1117,2026-01-31,Katherine Smith,north,Clothing,Cap,3.0,8151.89,0.0,24455.67,10015.74,Credit Card,Vignesh S
+ORD1001,2025-12-22,Anthony Romero,west,Stationery,Pen Pack,1.0,4864.21,5.0,4621.0,1860.74,Cash on Delivery,Arun Kumar
+ORD1113,07-12-2025,Regina Mckenzie,south,Electronics,Smartphone,7.0,38293.01,5.0,254648.52,40995.85,Cash on Delivery,Arun Kumar
+ORD1588,02-05-2026,Brandon Potts,NORTH,Clothing,Jeans,9.0,35933.92,15.0,274894.49,37591.76,Net Banking,Vignesh S
+ORD1165,2025-06-21,Mark Hale,south,Clothing,Cap,,19272.47,,173452.23,63827.19,,Ravi Teja
+ORD1184,28-08-2025,Tyler Martinez,West,Stationery,Backpack,4.0,27271.22,0.0,109084.88,34612.76,Credit Card,Mohammed Faiz
+ORD1372,26/02/2026,Erin Holden,east,Stationery,Backpack,7.0,54032.52,20.0,302582.11,24086.48,Cash on Delivery,Sneha Reddy
+ORD1274,2025-05-21,Alexandria Pierce,North,Electronics,Smartphone,9.0,27049.9,5.0,231276.64,60070.81,Debit Card,Sneha Reddy
+ORD1000,2025-09-17,Matthew Jones,East,Clothing,Jeans,7.0,35853.76,,250976.32,61409.25,Debit Card,Arun Kumar
+ORD1566,2025-08-13,Christy Brennan,South,Electronics,Laptop,2.0,18093.41,0.0,36186.82,8114.52,Net Banking,Priya Sharma
+ORD1540,22-07-2025,Mr. Derek Lucas MD,East,Electronics,Laptop,10.0,3020.2,0.0,30202.0,12596.0,Net Banking,Mohammed Faiz
+ORD1500,2025-10-24,David Miller,South,Clothing,Jacket,4.0,1833.74,20.0,5867.97,395.17,Net Banking,Sneha Reddy
+ORD1383,2026-01-23,Rachel Browning,west,Clothing,Shoes,2.0,24794.9,5.0,47110.31,10777.37,UPI,Arun Kumar
+ORD1405,2025-11-08,Brianna Salinas,east,Furniture,Bed Frame,2.0,25691.63,0.0,51383.26,13048.1,UPI,Karthik Raja
+ORD1561,21/06/2025,Russell Ballard,east,Furniture,Bookshelf,5.0,52236.04,0.0,261180.2,93068.35,Cash on Delivery,Karthik Raja
+ORD1020,16-06-2025,Randy Anderson,NORTH,Electronics,Smartphone,2.0,41269.61,15.0,70158.34,19298.56,Debit Card,Arun Kumar
+ORD1176,02/08/2025,Elizabeth Crane,West,Electronics,Smartphone,5.0,40819.66,10.0,183688.47,21863.97,UPI,Ravi Teja
+ORD1335,12-04-2026,Lori Wright,North,Stationery,Art Kit,6.0,12579.94,0.0,75479.64,25296.84,UPI,Ravi Teja
+ORD1379,16-04-2026,Evan Evans,East,Groceries,Spices Set,4.0,54967.71,0.0,219870.84,47968.76,Debit Card,Divya Menon
+ORD1545,17-09-2025,Heather Jackson,south,Stationery,Backpack,1.0,1845.12,15.0,1568.35,542.69,UPI,Anitha Rani
+ORD1171,05-12-2025,Jennifer Scott,NORTH,Clothing,Shoes,8.0,25117.42,10.0,180845.42,27200.3,Net Banking,Arun Kumar
+ORD1519,30/12/2025,Frank Cobb,North,Groceries,Cooking Oil,5.0,54977.06,5.0,261141.03,91332.03,Cash on Delivery,Ravi Teja
+ORD1507,13-07-2026,Raymond Moore,West,Electronics,Smartwatch,8.0,26885.41,0.0,215083.28,72055.44,Credit Card,Vignesh S
+ORD1152,06-01-2026,Nicole Gutierrez,north,Furniture,Study Table,4.0,6291.54,0.0,25166.16,5352.52,Net Banking,Anitha Rani
+ORD1413,25-04-2025,Jay Willis,East,Electronics,Smartphone,6.0,19360.11,5.0,110352.63,39279.81,UPI,Priya Sharma
+ORD1581,11-09-2025,Catherine Franco,East,Stationery,Art Kit,3.0,17698.39,0.0,53095.17,15414.72,Cash on Delivery,Divya Menon
+ORD1316,08/08/2025,Joseph Webster,West ,Stationery,Notebook Set,1.0,39793.85,0.0,39793.85,11847.14,Debit Card,Vignesh S
+ORD1258,11-06-2025,Lori Long PhD,north,Furniture,Study Table,10.0,33650.0,0.0,336500.0,82342.1,Cash on Delivery,Karthik Raja
+ORD1474,22/05/2025,Tiffany Simpson,West,Stationery,Desk Organizer,2.0,47239.7,0.0,94479.4,27763.22,UPI,Arun Kumar
+ORD1337,22-02-2026,Catherine Pena,north,Electronics,Tablet,2.0,48000.19,20.0,76800.3,13770.0,Net Banking,Karthik Raja
+ORD1538,2026-04-14,Michael Smith,west,Electronics,Laptop,2.0,53352.33,0.0,106704.66,35482.76,Net Banking,Sneha Reddy
+ORD1504,2025-08-12,Jose Reyes,west,Furniture,Study Table,6.0,43370.66,0.0,260223.96,92998.68,Credit Card,Divya Menon
+ORD1398,12-08-2025,Chelsea Williams,south,Clothing,Jacket,4.0,47692.62,20.0,152616.38,26893.66,Net Banking,Divya Menon
+ORD1423,25-11-2025,Chelsea Lee,NORTH,Electronics,Tablet,6.0,54064.91,0.0,324389.46,128547.48,Net Banking,Sneha Reddy
+ORD1480,2026-05-21,Amber Martinez,north,Groceries,Snacks Pack,1.0,8564.67,0.0,8564.67,2828.81,UPI,Ravi Teja
+ORD1422,10-01-2026,Stacey Boyd,west,Stationery,Notebook Set,2.0,36564.31,0.0,73128.62,28631.36,Credit Card,Divya Menon
+ORD1119,2026-02-15,Norman King,West ,Groceries,Rice Bag,10.0,37898.68,0.0,378986.8,109875.4,Cash on Delivery,Lakshmi Narayanan
+ORD1256,15-06-2025,Makayla Ward,North,Electronics,Smartphone,9.0,3813.92,20.0,27460.22,5595.08,Debit Card,Vignesh S
+ORD1249,2026-07-10,Tyler Moon Jr.,east,Clothing,Cap,1.0,34225.99,0.0,34225.99,14360.37,UPI,Arun Kumar
