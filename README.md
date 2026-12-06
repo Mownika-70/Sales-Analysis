@@ -1,6 +1,6 @@
 # Sales Analytics Dashboard
 
-An end-to-end sales data analytics project covering data cleaning, SQL analysis, Python visualization, and an interactive Power BI dashboard — built on a 600-row raw sales dataset.
+An end-to-end sales data analytics project covering data cleaning, SQL analysis, Python visualization, and an interactive Power BI dashboard — built on a 600 row raw sales dataset.
 
 ## Project Overview
 
